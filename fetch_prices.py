@@ -10,6 +10,9 @@ prices.json を更新するスクリプト（Python標準ライブラリのみ�
 - decklist.txt: 1行1カード名（日本語名・英語名どちらでも可、空行と # 始まりの行は無視）
 - prices.json : 読み込んで当日分（JST日付）の価格ポイントを追記し、書き戻す（冪等）
 - 取得できなかったカードは status に記録し、スクリプト全体は失敗させない
+- あわせて、types（タイプの日本語カテゴリ配列）と colors（カラーアイデンティティー
+  W/U/B/R/G の配列）が無いカードにだけ、Scryfall からタイプ・色情報を付与する。
+  Scryfall の取得に失敗しても価格取得全体は失敗させない。
 
 取得経路（晴れる屋の検索画面が使っているものと同じ Solr 系 API）:
     GET https://www.hareruyamtg.com/ja/products/search/unisearch_api
@@ -24,6 +27,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -39,6 +43,20 @@ SLEEP_SEC = 0.6       # リクエスト間隔（0.5秒以上空ける）
 TIMEOUT = 30
 ROWS = 200
 MAX_PAGES = 10
+
+SCRYFALL_API = "https://api.scryfall.com/cards/named"
+SCRYFALL_SLEEP_SEC = 0.12   # Scryfall の推奨間隔（100ms以上）
+# type_line の主要タイプ → 日本語カテゴリ（この並び順で types 配列を作る）
+TYPE_MAP = [
+    ("Creature", "クリーチャー"),
+    ("Land", "土地"),
+    ("Artifact", "アーティファクト"),
+    ("Enchantment", "エンチャント"),
+    ("Instant", "インスタント"),
+    ("Sorcery", "ソーサリー"),
+    ("Planeswalker", "プレインズウォーカー"),
+    ("Battle", "バトル"),
+]
 
 
 def http_get_json(url):
@@ -165,6 +183,75 @@ class NameTranslator:
         if is_japanese(t):
             return self.jp_to_en.get(t)
         return self.en_to_jp.get(t.lower())
+
+
+def http_get_scryfall(url):
+    """Scryfall API を GET して JSON を返す。失敗時は例外。"""
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "mtg-price-watch/1.0",
+        "Accept": "application/json",
+    })
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def extract_types(type_lines):
+    """type_line 群（両面カードは全ての面）から主要タイプの日本語カテゴリ配列を作る。"""
+    parts = []
+    for tl in type_lines:
+        if tl:
+            parts.append(tl.split("—")[0])  # サブタイプ側は見ない
+    found = []
+    for en, jp in TYPE_MAP:
+        if any(en in p for p in parts):
+            found.append(jp)
+    return found or ["その他"]
+
+
+def scryfall_lookup(name_en):
+    """
+    Scryfall で英語名を引き、(types, colors) を返す。引けなければ None。
+    exact で見つからなければ fuzzy を試す。HTTP 404 以外の失敗はその場で諦める。
+    """
+    if not name_en:
+        return None
+    for mode in ("exact", "fuzzy"):
+        q = urllib.parse.urlencode({mode: name_en})
+        try:
+            time.sleep(SCRYFALL_SLEEP_SEC)
+            card = http_get_scryfall(SCRYFALL_API + "?" + q)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                continue
+            return None
+        except Exception:  # noqa: BLE001
+            return None
+        type_lines = []
+        if card.get("type_line"):
+            type_lines.append(card["type_line"])
+        for face in card.get("card_faces") or []:
+            if face.get("type_line"):
+                type_lines.append(face["type_line"])
+        types = extract_types(type_lines)
+        colors = [c for c in (card.get("color_identity") or []) if c in "WUBRG"]
+        return types, colors
+    return None
+
+
+def enrich_record(rec):
+    """
+    types/colors が無いレコードにだけ Scryfall からタイプ・色を付与する。
+    引けなかった場合はフィールドを無いままにし（次回実行時に再試行）、
+    例外は外へ投げない（価格取得全体を失敗させないため）。
+    """
+    if "types" in rec:
+        return
+    try:
+        result = scryfall_lookup(rec.get("name_en"))
+    except Exception:  # noqa: BLE001
+        result = None
+    if result is not None:
+        rec["types"], rec["colors"] = result
 
 
 def fetch_cheapest(name, translator):
@@ -303,6 +390,7 @@ def main(argv):
             status, best, matched = "error", None, []
             print(f"[{i}/{len(names)}] {name}: ERROR {e}")
         update_record(rec, name, status, best, matched, today)
+        enrich_record(rec)  # types/colors が無いカードだけ Scryfall で付与
         counts[status] = counts.get(status, 0) + 1
         if status == "priced":
             cur = rec["current"]
@@ -322,6 +410,10 @@ def main(argv):
           f"在庫なし {counts.get('no_stock', 0)} / "
           f"未解決 {counts.get('not_found', 0)} / "
           f"エラー {counts.get('error', 0)}")
+    no_types = sum(1 for c in cards if "types" not in c)
+    if no_types:
+        print(f"タイプ・色情報を付与できなかったカード: {no_types} 件"
+              "（次回実行時に再試行します）")
     return 0
 
 

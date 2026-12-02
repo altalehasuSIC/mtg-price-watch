@@ -65,6 +65,62 @@
   }
   .controls input[type="search"] { flex: 1 1 220px; }
   .controls .count { color: var(--muted); font-size: 0.9rem; }
+  .chiprow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin: 8px 0 0;
+  }
+  .chiprow .chip-label { color: var(--muted); font-size: 0.85rem; margin-right: 2px; }
+  .chip {
+    background: var(--panel2);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .chip:hover { color: var(--text); }
+  .chip.on {
+    background: rgba(77, 163, 255, 0.18);
+    color: var(--accent);
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+  .decklist-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 14px 0 4px;
+  }
+  .decklist-box .dl-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .decklist-box h2 { font-size: 1.02rem; margin: 0; }
+  .decklist-box .dl-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .decklist-box .dl-count { color: var(--muted); font-size: 0.88rem; }
+  .decklist-box a.edit-link { color: var(--accent); font-size: 0.85rem; text-decoration: none; }
+  .decklist-box a.edit-link:hover { text-decoration: underline; }
+  .decklist-box .dl-note { color: var(--muted); font-size: 0.82rem; margin: 10px 0 0; }
+  .decklist-names {
+    margin: 10px 0 2px;
+    padding: 0;
+    list-style: none;
+    columns: 3;
+    column-gap: 28px;
+    font-size: 0.88rem;
+  }
+  .decklist-names li { break-inside: avoid; padding: 1px 0; }
+  @media (max-width: 800px) { .decklist-names { columns: 2; } }
+  @media (max-width: 480px) { .decklist-names { columns: 1; } }
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -90,6 +146,7 @@
   .card .body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
   .card .name-jp { font-weight: 700; font-size: 0.98rem; }
   .card .name-en { color: var(--muted); font-size: 0.8rem; }
+  .card .typecolor { color: var(--muted); font-size: 0.78rem; }
   .card .price { font-size: 1.25rem; font-weight: 800; margin-top: 4px; }
   .card .price .nostock-price { font-size: 0.85rem; color: var(--muted); font-weight: 400; }
   .badge {
@@ -157,6 +214,21 @@
     </div>
   </section>
 
+  <section class="decklist-box" id="decklist-box">
+    <div class="dl-head">
+      <h2>取得元リスト（監視対象）</h2>
+      <div class="dl-actions">
+        <span class="dl-count" id="decklist-count">読み込み中…</span>
+        <a class="edit-link" href="https://github.com/altalehasuSIC/mtg-price-watch/edit/main/decklist.txt" target="_blank" rel="noopener">GitHubでリストを編集</a>
+        <button type="button" class="chip" id="decklist-toggle" aria-expanded="false">一覧を表示</button>
+      </div>
+    </div>
+    <div id="decklist-panel" hidden>
+      <p class="dl-note">このリスト（decklist.txt）のカードを監視しています。GitHub上でリストを編集すると、翌朝の自動取得から監視対象が変わります。</p>
+      <ul class="decklist-names" id="decklist-names"></ul>
+    </div>
+  </section>
+
   <div class="controls">
     <input type="search" id="q" placeholder="カード名で検索（日本語・英語）">
     <select id="sort">
@@ -172,6 +244,13 @@
       <option value="out">在庫なしのみ</option>
     </select>
     <span class="count" id="count"></span>
+  </div>
+
+  <div class="chiprow" id="type-chips">
+    <span class="chip-label">タイプ：</span>
+  </div>
+  <div class="chiprow" id="color-chips">
+    <span class="chip-label">色：</span>
   </div>
 
   <main>
@@ -195,6 +274,96 @@ const signedPct = (n) => (n > 0 ? "+" : n < 0 ? "−" : "±") + Math.abs(n).toFi
 
 let CARDS = [];
 let META = {};
+
+const TYPE_CHIPS = ["クリーチャー", "土地", "アーティファクト", "エンチャント",
+  "インスタント", "ソーサリー", "プレインズウォーカー", "その他"];
+const COLOR_CHIPS = [
+  { key: "W", label: "白" }, { key: "U", label: "青" }, { key: "B", label: "黒" },
+  { key: "R", label: "赤" }, { key: "G", label: "緑" },
+  { key: "M", label: "多色" }, { key: "C", label: "無色" }
+];
+const COLOR_LABEL = { W: "白", U: "青", B: "黒", R: "赤", G: "緑" };
+const selTypes = new Set();
+const selColors = new Set();
+
+function colorMatches(card, key) {
+  if (!Array.isArray(card.colors)) return false;
+  if (key === "M") return card.colors.length >= 2;
+  if (key === "C") return card.colors.length === 0;
+  return card.colors.includes(key);
+}
+
+function matchesTypeColor(card) {
+  if (selTypes.size) {
+    const t = Array.isArray(card.types) ? card.types : [];
+    if (!t.some((x) => selTypes.has(x))) return false;
+  }
+  if (selColors.size) {
+    let ok = false;
+    for (const k of selColors) {
+      if (colorMatches(card, k)) { ok = true; break; }
+    }
+    if (!ok) return false;
+  }
+  return true;
+}
+
+function buildChips() {
+  const tw = document.getElementById("type-chips");
+  for (const t of TYPE_CHIPS) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.textContent = t;
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      if (selTypes.has(t)) selTypes.delete(t); else selTypes.add(t);
+      b.classList.toggle("on", selTypes.has(t));
+      b.setAttribute("aria-pressed", String(selTypes.has(t)));
+      applyView();
+    });
+    tw.appendChild(b);
+  }
+  const cw = document.getElementById("color-chips");
+  for (const c of COLOR_CHIPS) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.textContent = c.label;
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      if (selColors.has(c.key)) selColors.delete(c.key); else selColors.add(c.key);
+      b.classList.toggle("on", selColors.has(c.key));
+      b.setAttribute("aria-pressed", String(selColors.has(c.key)));
+      applyView();
+    });
+    cw.appendChild(b);
+  }
+}
+
+async function loadDecklist() {
+  const countEl = document.getElementById("decklist-count");
+  const toggle = document.getElementById("decklist-toggle");
+  const panel = document.getElementById("decklist-panel");
+  toggle.addEventListener("click", () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    toggle.textContent = open ? "一覧を閉じる" : "一覧を表示";
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  try {
+    const resp = await fetch("decklist.txt", { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const text = await resp.text();
+    const names = text.split(/\r?\n/).map((s) => s.trim())
+      .filter((s) => s && !s.startsWith("#"));
+    countEl.textContent = "全 " + names.length + " 種";
+    document.getElementById("decklist-names").innerHTML =
+      names.map((n) => "<li>" + esc(n) + "</li>").join("");
+  } catch (e) {
+    countEl.textContent = "decklist.txt を読み込めませんでした";
+  }
+}
 
 function diffOf(card) {
   if (!card.current || card.prev_price == null) return null;
@@ -258,6 +427,17 @@ function cardHtml(card) {
     const fd = cur.price - card.first_price;
     firstHtml = '<div class="first">初回比 ' + signedYen(fd) + "</div>";
   }
+  let typeHtml = "";
+  {
+    const t = Array.isArray(card.types) ? card.types.join("・") : "";
+    const col = Array.isArray(card.colors)
+      ? (card.colors.length ? card.colors.map((x) => COLOR_LABEL[x] || x).join("") : "無色")
+      : "";
+    const parts = [t, col].filter(Boolean);
+    if (parts.length) {
+      typeHtml = '<div class="typecolor">' + esc(parts.join(" ／ ")) + "</div>";
+    }
+  }
   const imgHtml = card.image_url
     ? '<img src="' + esc(card.image_url) + '" alt="' + esc(nameJp) + '" loading="lazy">'
     : '<span class="noimg">画像なし</span>';
@@ -274,6 +454,7 @@ function cardHtml(card) {
     '<div class="body">' +
     '<div class="name-jp">' + esc(nameJp) + "</div>" +
     '<div class="name-en">' + esc(nameEn) + "</div>" +
+    typeHtml +
     priceHtml + badgeHtml + firstHtml + meta + link +
     "</div></article>";
 }
@@ -289,6 +470,7 @@ function applyView() {
     }
     if (stock === "in" && c.status !== "priced") return false;
     if (stock === "out" && c.status === "priced") return false;
+    if (!matchesTypeColor(c)) return false;
     return true;
   });
   const priceOf = (c) => (c.current ? c.current.price : Number.POSITIVE_INFINITY);
@@ -352,6 +534,8 @@ async function init() {
     "監視リスト「" + (META.list_name || "") + "」全 " + CARDS.length +
     " 種 / データ更新: " + (META.updated_at || "―");
   renderSummary();
+  buildChips();
+  loadDecklist();
   applyView();
   for (const id of ["q", "sort", "stock"]) {
     document.getElementById(id).addEventListener("input", applyView);
