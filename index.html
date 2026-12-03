@@ -17,6 +17,7 @@
     --down: #3ecf6f;
     --flat: #93a3b5;
     --border: #2c3949;
+    --fav: #ffc400;
   }
   * { box-sizing: border-box; }
   body {
@@ -90,6 +91,34 @@
     border-color: var(--accent);
     font-weight: 700;
   }
+  .chip.fav-chip.on {
+    background: rgba(255, 196, 0, 0.15);
+    color: var(--fav);
+    border-color: var(--fav);
+  }
+  .list-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 2px;
+  }
+  .list-tab {
+    background: var(--panel);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .list-tab:hover { color: var(--text); }
+  .list-tab.on {
+    background: rgba(77, 163, 255, 0.18);
+    color: var(--accent);
+    border-color: var(--accent);
+    font-weight: 700;
+  }
   .decklist-box {
     background: var(--panel);
     border: 1px solid var(--border);
@@ -144,7 +173,20 @@
   .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .card .imgbox .noimg { color: var(--muted); font-size: 0.85rem; padding: 12px; text-align: center; }
   .card .body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-  .card .name-jp { font-weight: 700; font-size: 0.98rem; }
+  .card .name-row { display: flex; align-items: flex-start; gap: 6px; }
+  .card .name-jp { font-weight: 700; font-size: 0.98rem; flex: 1; }
+  .fav-btn {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 1.15rem;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .fav-btn:hover { color: var(--fav); }
+  .fav-btn.on { color: var(--fav); }
   .card .name-en { color: var(--muted); font-size: 0.8rem; }
   .card .typecolor { color: var(--muted); font-size: 0.78rem; }
   .card .price { font-size: 1.25rem; font-weight: 800; margin-top: 4px; }
@@ -189,6 +231,67 @@
   @media (max-width: 560px) {
     .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   }
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 8, 12, 0.72);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 24px 12px;
+    overflow-y: auto;
+    z-index: 50;
+  }
+  .modal-overlay[hidden] { display: none; }
+  .modal {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px 20px;
+    max-width: 640px;
+    width: 100%;
+  }
+  .modal h2 { font-size: 1.1rem; margin: 0 0 6px; }
+  .modal .m-note { color: var(--muted); font-size: 0.85rem; margin: 0 0 12px; }
+  .modal label { display: block; font-size: 0.88rem; margin: 12px 0 4px; }
+  .modal input[type="text"], .modal textarea {
+    width: 100%;
+    background: var(--panel2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 0.95rem;
+    font-family: inherit;
+  }
+  .modal textarea { line-height: 1.5; resize: vertical; }
+  .modal .id-row { display: flex; align-items: center; gap: 6px; }
+  .modal .id-row .affix { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+  .modal .id-row input { flex: 1; }
+  .modal .m-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: center; }
+  .btn {
+    background: var(--accent);
+    color: #08131f;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .btn.sub {
+    background: var(--panel2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .modal .steps { color: var(--muted); font-size: 0.85rem; margin: 12px 0 0; padding-left: 20px; }
+  .modal .steps a { color: var(--accent); }
+  .modal .filename { font-size: 0.92rem; margin: 12px 0 6px; }
+  .modal .filename code { background: var(--panel2); padding: 1px 7px; border-radius: 6px; }
+  .modal .copy-msg { color: var(--down); font-size: 0.85rem; }
+  .modal .close-row { display: flex; justify-content: flex-end; }
 </style>
 </head>
 <body>
@@ -198,6 +301,8 @@
     <p class="sub" id="subtitle">データを読み込み中です…</p>
     <p class="sub">価格の定義：そのカードの全印刷のうち、晴れる屋での「日本語版・NM（ニアミント）・在庫あり」の最安値。毎朝 GitHub Actions が自動取得します。</p>
   </header>
+
+  <nav class="list-tabs" id="list-tabs" aria-label="監視リスト切り替え"></nav>
 
   <section class="summary" id="summary" hidden>
     <div class="stat">
@@ -224,15 +329,16 @@
 
   <section class="decklist-box" id="decklist-box">
     <div class="dl-head">
-      <h2>取得元リスト（監視対象）</h2>
+      <h2>取得元リスト（監視対象）<span id="decklist-listname"></span></h2>
       <div class="dl-actions">
         <span class="dl-count" id="decklist-count">読み込み中…</span>
-        <a class="edit-link" href="https://github.com/altalehasuSIC/mtg-price-watch/edit/main/decklist.txt" target="_blank" rel="noopener">GitHubでリストを編集</a>
+        <a class="edit-link" id="decklist-edit" href="#" target="_blank" rel="noopener">GitHubでリストを編集</a>
+        <button type="button" class="chip" id="import-open">監視リストをインポート</button>
         <button type="button" class="chip" id="decklist-toggle" aria-expanded="false">一覧を表示</button>
       </div>
     </div>
     <div id="decklist-panel" hidden>
-      <p class="dl-note">このリスト（decklist.txt）のカードを監視しています。GitHub上でリストを編集すると、翌朝の自動取得から監視対象が変わります。</p>
+      <p class="dl-note" id="decklist-note"></p>
       <ul class="decklist-names" id="decklist-names"></ul>
     </div>
   </section>
@@ -254,6 +360,11 @@
     <span class="count" id="count"></span>
   </div>
 
+  <div class="chiprow" id="fav-row">
+    <span class="chip-label">お気に入り：</span>
+    <button type="button" class="chip fav-chip" id="fav-only" aria-pressed="false">★ お気に入りのみ</button>
+    <span class="count" id="fav-count" style="color:var(--muted); font-size:0.85rem;"></span>
+  </div>
   <div class="chiprow" id="type-chips">
     <span class="chip-label">タイプ：</span>
   </div>
@@ -267,8 +378,47 @@
   </main>
 
   <footer>
-    <p>価格は晴れる屋の販売価格（日本語版・NM・在庫あり最安）です。在庫なしのカードには、最後に在庫があった時点の価格を表示しています。「WG最安」は Wisdom Guild に掲載されている出品のうち、在庫があるものの最安値とその販売ショップです。このページは prices.json を読み込んで表示しています。</p>
+    <p>価格は晴れる屋の販売価格（日本語版・NM・在庫あり最安）です。在庫なしのカードには、最後に在庫があった時点の価格を表示しています。「WG最安」は Wisdom Guild に掲載されている出品のうち、在庫があるものの最安値とその販売ショップです。お気に入り（★）はこのブラウザに保存され、リストを切り替えても共通です。このページは prices.json を読み込んで表示しています。</p>
   </footer>
+</div>
+
+<div class="modal-overlay" id="import-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="import-title">
+    <div class="close-row">
+      <button type="button" class="chip" id="import-close">閉じる</button>
+    </div>
+    <h2 id="import-title">監視リストをインポート</h2>
+    <p class="m-note">デッキリストを貼り付けると、監視リスト用ファイル（list-*.txt）の内容を作成します。作成したファイルを GitHub リポジトリに追加すると、翌朝の自動取得から監視対象になります（カード名の解決は取得時に行われます）。</p>
+    <label for="imp-name">リスト名</label>
+    <input type="text" id="imp-name" placeholder="例：ボーグ女王 明滅軸">
+    <label for="imp-id">リストID（ファイル名は list-＜ID＞.txt になります）</label>
+    <div class="id-row">
+      <span class="affix">list-</span>
+      <input type="text" id="imp-id" placeholder="例：borg-blink">
+      <span class="affix">.txt</span>
+    </div>
+    <label for="imp-text">デッキリスト（1行に1枚。「1 カード名」「1x カード名 (SET) 123」等の形式でもOK）</label>
+    <textarea id="imp-text" rows="10" placeholder="1 ボーグ・クイーン&#10;1x Sol Ring (C21) 263&#10;土地税"></textarea>
+    <div class="m-actions">
+      <button type="button" class="btn" id="imp-generate">ファイルを作成</button>
+      <span class="copy-msg" id="imp-error" style="color:var(--up);"></span>
+    </div>
+    <div id="imp-result" hidden>
+      <p class="filename">ファイル名：<code id="imp-filename"></code>（<span id="imp-count"></span>）</p>
+      <textarea id="imp-output" rows="10" readonly></textarea>
+      <div class="m-actions">
+        <button type="button" class="btn sub" id="imp-download">ダウンロード</button>
+        <button type="button" class="btn sub" id="imp-copy">内容をコピー</button>
+        <span class="copy-msg" id="imp-copy-msg"></span>
+      </div>
+      <ol class="steps">
+        <li><a href="https://github.com/altalehasuSIC/mtg-price-watch/new/main" target="_blank" rel="noopener">GitHubで新規ファイル作成ページ</a>を開く</li>
+        <li>ファイル名欄に上のファイル名（list-＜ID＞.txt）を入力する</li>
+        <li>内容欄に、作成した内容を貼り付けてコミットする</li>
+        <li>これで登録完了です。翌朝の自動取得から監視が始まります</li>
+      </ol>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -282,6 +432,8 @@ const signedPct = (n) => (n > 0 ? "+" : n < 0 ? "−" : "±") + Math.abs(n).toFi
 
 let CARDS = [];
 let META = {};
+let LISTS = [];
+let selList = "all";
 
 const TYPE_CHIPS = ["クリーチャー", "土地", "アーティファクト", "エンチャント",
   "インスタント", "ソーサリー", "プレインズウォーカー", "その他"];
@@ -294,6 +446,39 @@ const COLOR_LABEL = { W: "白", U: "青", B: "黒", R: "赤", G: "緑" };
 const selTypes = new Set();
 const selColors = new Set();
 
+/* ---------- お気に入り（localStorage保存） ---------- */
+const FAV_STORAGE_KEY = "mtg-price-watch:favorites:v1";
+
+function favKeyOf(card) {
+  return (card && (card.name_en || card.name_jp)) || "";
+}
+
+function loadFavorites() {
+  try {
+    const raw = localStorage.getItem(FAV_STORAGE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? arr.filter((x) => typeof x === "string") : []);
+  } catch (e) {
+    return new Set();
+  }
+}
+
+function saveFavorites(set) {
+  try {
+    localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...set]));
+  } catch (e) { /* 保存できなくても表示は続ける */ }
+}
+
+let FAVS = loadFavorites();
+let favOnly = false;
+
+function toggleFavorite(key) {
+  if (!key) return;
+  if (FAVS.has(key)) FAVS.delete(key); else FAVS.add(key);
+  saveFavorites(FAVS);
+}
+
+/* ---------- フィルター（純粋関数） ---------- */
 function colorMatches(card, key) {
   if (!Array.isArray(card.colors)) return false;
   if (key === "M") return card.colors.length >= 2;
@@ -301,19 +486,104 @@ function colorMatches(card, key) {
   return card.colors.includes(key);
 }
 
-function matchesTypeColor(card) {
-  if (selTypes.size) {
-    const t = Array.isArray(card.types) ? card.types : [];
-    if (!t.some((x) => selTypes.has(x))) return false;
+function cardInList(card, listId) {
+  if (!listId || listId === "all") return true;
+  if (!Array.isArray(card.lists)) return true; // 所属情報が無い旧データは除外しない
+  return card.lists.includes(listId);
+}
+
+function cardMatchesFilters(card, f) {
+  if (!cardInList(card, f.listId)) return false;
+  if (f.favOnly && !f.favs.has(favKeyOf(card))) return false;
+  if (f.q) {
+    const hay = ((card.name_jp || "") + " " + (card.name_en || "")).toLowerCase();
+    if (!hay.includes(f.q)) return false;
   }
-  if (selColors.size) {
+  if (f.stock === "in" && card.status !== "priced") return false;
+  if (f.stock === "out" && card.status === "priced") return false;
+  if (f.types && f.types.size) {
+    const t = Array.isArray(card.types) ? card.types : [];
+    if (!t.some((x) => f.types.has(x))) return false;
+  }
+  if (f.colors && f.colors.size) {
     let ok = false;
-    for (const k of selColors) {
+    for (const k of f.colors) {
       if (colorMatches(card, k)) { ok = true; break; }
     }
     if (!ok) return false;
   }
   return true;
+}
+
+/* ---------- インポート整形（純粋関数） ---------- */
+function formatImportText(text) {
+  const out = [];
+  const seen = new Set();
+  for (const raw of String(text || "").split(/\r?\n/)) {
+    let line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    line = line.replace(/^\d+\s*[x×]\s+/i, "");              // "1x " / "1× "
+    line = line.replace(/^\d+\s+/, "");                        // "1 "
+    line = line.replace(/\s*\*F\*\s*$/i, "");                  // フォイルマーカー
+    line = line.replace(/\s*\([A-Za-z0-9]{2,6}\)\s*\S*\s*$/, ""); // " (SET) 123"
+    line = line.trim();
+    if (!line) continue;
+    const key = line.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(line);
+  }
+  return out;
+}
+
+function slugifyId(name) {
+  const s = String(name || "").toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  if (s) return s;
+  const d = new Date();
+  const p = (n) => String(n).padStart(2, "0");
+  return "" + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) +
+    p(d.getHours()) + p(d.getMinutes()) + p(d.getSeconds());
+}
+
+function sanitizeId(value) {
+  return String(value || "").toLowerCase()
+    .replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+/* ---------- リスト切り替え ---------- */
+function listFileOf(id) {
+  return id === "decklist" ? "decklist.txt" : "list-" + id + ".txt";
+}
+
+function sourceListId() {
+  if (selList !== "all") return selList;
+  return LISTS.length ? LISTS[0].id : "decklist";
+}
+
+function renderListTabs() {
+  const nav = document.getElementById("list-tabs");
+  nav.innerHTML = "";
+  const mk = (id, label) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "list-tab" + (selList === id ? " on" : "");
+    b.textContent = label;
+    b.setAttribute("aria-pressed", String(selList === id));
+    b.addEventListener("click", () => {
+      if (selList === id) return;
+      selList = id;
+      renderListTabs();
+      renderSummary();
+      loadDecklist();
+      applyView();
+    });
+    nav.appendChild(b);
+  };
+  mk("all", "すべて");
+  for (const l of LISTS) {
+    mk(l.id, l.name + "（" + l.count + "）");
+  }
 }
 
 function buildChips() {
@@ -347,20 +617,34 @@ function buildChips() {
     });
     cw.appendChild(b);
   }
+  const favBtn = document.getElementById("fav-only");
+  favBtn.addEventListener("click", () => {
+    favOnly = !favOnly;
+    favBtn.classList.toggle("on", favOnly);
+    favBtn.setAttribute("aria-pressed", String(favOnly));
+    applyView();
+  });
+}
+
+function renderFavCount() {
+  document.getElementById("fav-count").textContent =
+    FAVS.size ? FAVS.size + " 件登録" : "";
 }
 
 async function loadDecklist() {
   const countEl = document.getElementById("decklist-count");
-  const toggle = document.getElementById("decklist-toggle");
-  const panel = document.getElementById("decklist-panel");
-  toggle.addEventListener("click", () => {
-    const open = panel.hidden;
-    panel.hidden = !open;
-    toggle.textContent = open ? "一覧を閉じる" : "一覧を表示";
-    toggle.setAttribute("aria-expanded", String(open));
-  });
+  const id = sourceListId();
+  const file = listFileOf(id);
+  const meta = LISTS.find((l) => l.id === id);
+  document.getElementById("decklist-listname").textContent =
+    meta ? " ― " + meta.name : "";
+  document.getElementById("decklist-edit").href =
+    "https://github.com/altalehasuSIC/mtg-price-watch/edit/main/" + file;
+  document.getElementById("decklist-note").textContent =
+    "このリスト（" + file + "）のカードを監視しています。GitHub上でリストを編集すると、翌朝の自動取得から監視対象が変わります。" +
+    (selList === "all" && LISTS.length > 1 ? "（「すべて」表示中は先頭のリストを表示しています）" : "");
   try {
-    const resp = await fetch("decklist.txt", { cache: "no-store" });
+    const resp = await fetch(file, { cache: "no-store" });
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const text = await resp.text();
     const names = text.split(/\r?\n/).map((s) => s.trim())
@@ -369,7 +653,8 @@ async function loadDecklist() {
     document.getElementById("decklist-names").innerHTML =
       names.map((n) => "<li>" + esc(n) + "</li>").join("");
   } catch (e) {
-    countEl.textContent = "decklist.txt を読み込めませんでした";
+    countEl.textContent = file + " を読み込めませんでした";
+    document.getElementById("decklist-names").innerHTML = "";
   }
 }
 
@@ -413,13 +698,14 @@ function wgHtml(card) {
 }
 
 function renderSummary() {
-  const priced = CARDS.filter((c) => c.status === "priced" && c.current);
-  const noStock = CARDS.filter((c) => c.status !== "priced");
-  const diffs = CARDS.map((c) => ({ c, d: diffOf(c) })).filter((x) => x.d && x.d.amount !== 0);
+  const subset = CARDS.filter((c) => cardInList(c, selList));
+  const priced = subset.filter((c) => c.status === "priced" && c.current);
+  const noStock = subset.filter((c) => c.status !== "priced");
+  const diffs = subset.map((c) => ({ c, d: diffOf(c) })).filter((x) => x.d && x.d.amount !== 0);
   const ups = diffs.filter((x) => x.d.amount > 0).sort((a, b) => b.d.amount - a.d.amount);
   const downs = diffs.filter((x) => x.d.amount < 0).sort((a, b) => a.d.amount - b.d.amount);
 
-  document.getElementById("stat-priced").textContent = priced.length + " / " + CARDS.length + " 種";
+  document.getElementById("stat-priced").textContent = priced.length + " / " + subset.length + " 種";
   document.getElementById("stat-nostock").textContent = "在庫なし・取得不可 " + noStock.length + " 種";
   document.getElementById("stat-up").textContent = ups.length + " 種";
   document.getElementById("stat-up-note").textContent = ups.length
@@ -429,10 +715,10 @@ function renderSummary() {
   document.getElementById("stat-down-note").textContent = downs.length
     ? "最大 " + esc(downs[0].c.name_jp || downs[0].c.name_en) + " " + signedYen(downs[0].d.amount)
     : "―";
-  const dates = CARDS.map((c) => c.current && c.current.date).filter(Boolean).sort();
+  const dates = subset.map((c) => c.current && c.current.date).filter(Boolean).sort();
   const lastDate = dates.length ? dates[dates.length - 1] : null;
   document.getElementById("stat-date").textContent = lastDate || "―";
-  const prevDates = CARDS.flatMap((c) => (c.history || []).map((h) => h.date))
+  const prevDates = subset.flatMap((c) => (c.history || []).map((h) => h.date))
     .filter((d) => d !== lastDate).sort();
   document.getElementById("stat-prev-date").textContent =
     "前回確認：" + (prevDates.length ? prevDates[prevDates.length - 1] : "―");
@@ -443,6 +729,10 @@ function cardHtml(card) {
   const nameJp = card.name_jp || card.name_en || "";
   const nameEn = card.name_en || "";
   const cur = card.current;
+  const fkey = favKeyOf(card);
+  const favHtml = '<button type="button" class="fav-btn' + (FAVS.has(fkey) ? " on" : "") +
+    '" data-fav="' + esc(fkey) + '" aria-pressed="' + String(FAVS.has(fkey)) +
+    '" title="お気に入り">★</button>';
   let priceHtml = "";
   let badgeHtml = "";
   if (card.status === "priced" && cur) {
@@ -493,7 +783,7 @@ function cardHtml(card) {
   return '<article class="card">' +
     '<div class="imgbox">' + imgHtml + "</div>" +
     '<div class="body">' +
-    '<div class="name-jp">' + esc(nameJp) + "</div>" +
+    '<div class="name-row"><div class="name-jp">' + esc(nameJp) + "</div>" + favHtml + "</div>" +
     '<div class="name-en">' + esc(nameEn) + "</div>" +
     typeHtml +
     priceHtml + badgeHtml + wgHtml(card) + firstHtml + meta + link +
@@ -501,19 +791,17 @@ function cardHtml(card) {
 }
 
 function applyView() {
-  const q = document.getElementById("q").value.trim().toLowerCase();
+  const f = {
+    q: document.getElementById("q").value.trim().toLowerCase(),
+    stock: document.getElementById("stock").value,
+    types: selTypes,
+    colors: selColors,
+    favOnly: favOnly,
+    favs: FAVS,
+    listId: selList
+  };
   const sort = document.getElementById("sort").value;
-  const stock = document.getElementById("stock").value;
-  let list = CARDS.filter((c) => {
-    if (q) {
-      const hay = ((c.name_jp || "") + " " + (c.name_en || "")).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    if (stock === "in" && c.status !== "priced") return false;
-    if (stock === "out" && c.status === "priced") return false;
-    if (!matchesTypeColor(c)) return false;
-    return true;
-  });
+  const list = CARDS.filter((c) => cardMatchesFilters(c, f));
   const priceOf = (c) => (c.current ? c.current.price : Number.POSITIVE_INFINITY);
   const diffVal = (c) => {
     const d = diffOf(c);
@@ -551,6 +839,70 @@ function applyView() {
     msg.hidden = true;
   }
   document.getElementById("count").textContent = list.length + " 種表示";
+  renderFavCount();
+}
+
+/* ---------- インポートモーダル ---------- */
+function setupImport() {
+  const modal = document.getElementById("import-modal");
+  const nameInput = document.getElementById("imp-name");
+  const idInput = document.getElementById("imp-id");
+  let idEdited = false;
+  idInput.addEventListener("input", () => { idEdited = true; });
+  nameInput.addEventListener("input", () => {
+    if (!idEdited) idInput.value = slugifyId(nameInput.value);
+  });
+  document.getElementById("import-open").addEventListener("click", () => {
+    modal.hidden = false;
+  });
+  const close = () => { modal.hidden = true; };
+  document.getElementById("import-close").addEventListener("click", close);
+  modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) close();
+  });
+
+  let generated = null;
+  document.getElementById("imp-generate").addEventListener("click", () => {
+    const errEl = document.getElementById("imp-error");
+    const name = nameInput.value.trim();
+    const names = formatImportText(document.getElementById("imp-text").value);
+    if (!name) { errEl.textContent = "リスト名を入力してください。"; return; }
+    if (!names.length) { errEl.textContent = "デッキリストを貼り付けてください。"; return; }
+    errEl.textContent = "";
+    const id = sanitizeId(idInput.value) || slugifyId(name);
+    idInput.value = id;
+    const filename = "list-" + id + ".txt";
+    const content = "# " + name + "\n" + names.join("\n") + "\n";
+    generated = { filename, content };
+    document.getElementById("imp-filename").textContent = filename;
+    document.getElementById("imp-count").textContent = names.length + " 種";
+    document.getElementById("imp-output").value = content;
+    document.getElementById("imp-copy-msg").textContent = "";
+    document.getElementById("imp-result").hidden = false;
+  });
+  document.getElementById("imp-download").addEventListener("click", () => {
+    if (!generated) return;
+    const blob = new Blob([generated.content], { type: "text/plain;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = generated.filename;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  document.getElementById("imp-copy").addEventListener("click", async () => {
+    if (!generated) return;
+    const msgEl = document.getElementById("imp-copy-msg");
+    try {
+      await navigator.clipboard.writeText(generated.content);
+      msgEl.textContent = "コピーしました";
+    } catch (e) {
+      const out = document.getElementById("imp-output");
+      out.select();
+      document.execCommand("copy");
+      msgEl.textContent = "コピーしました";
+    }
+  });
 }
 
 async function init() {
@@ -567,15 +919,34 @@ async function init() {
       "）。GitHub Pages 上で開いているか、同じ場所に prices.json があるかを確認してください。";
     return;
   }
-  if (META.list_name) {
+  LISTS = Array.isArray(META.lists) && META.lists.length
+    ? META.lists
+    : [{ id: "decklist", name: META.list_name || "監視リスト", count: CARDS.length }];
+  if (LISTS.length === 1) {
     document.getElementById("title").textContent =
-      "コマンダー新録・再録価格監視 ― " + META.list_name;
+      "コマンダー新録・再録価格監視 ― " + LISTS[0].name;
   }
   document.getElementById("subtitle").textContent =
-    "監視リスト「" + (META.list_name || "") + "」全 " + CARDS.length +
+    "監視リスト " + LISTS.length + " 件 / 登録カード全 " + CARDS.length +
     " 種 / データ更新: " + (META.updated_at || "―");
+  const toggle = document.getElementById("decklist-toggle");
+  const panel = document.getElementById("decklist-panel");
+  toggle.addEventListener("click", () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    toggle.textContent = open ? "一覧を閉じる" : "一覧を表示";
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  document.getElementById("grid").addEventListener("click", (e) => {
+    const btn = e.target.closest ? e.target.closest("[data-fav]") : null;
+    if (!btn) return;
+    toggleFavorite(btn.getAttribute("data-fav"));
+    applyView();
+  });
+  renderListTabs();
   renderSummary();
   buildChips();
+  setupImport();
   loadDecklist();
   applyView();
   for (const id of ["q", "sort", "stock"]) {
@@ -583,7 +954,16 @@ async function init() {
     document.getElementById(id).addEventListener("change", applyView);
   }
 }
-init();
+
+if (typeof window !== "undefined" && typeof document !== "undefined") {
+  init();
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    favKeyOf, loadFavorites, cardInList, cardMatchesFilters, colorMatches,
+    formatImportText, slugifyId, sanitizeId, listFileOf, FAV_STORAGE_KEY
+  };
+}
 </script>
 </body>
 </html>

@@ -5,9 +5,17 @@
 prices.json を更新するスクリプト（Python標準ライブラリのみ）。
 
 使い方:
-    python3 fetch_prices.py [decklist.txt] [prices.json]
+    python3 fetch_prices.py [リストファイル] [prices.json]
 
-- decklist.txt: 1行1カード名（日本語名・英語名どちらでも可、空行と # 始まりの行は無視）
+- リストファイル省略時: スクリプトと同じ場所にある list-*.txt を全て監視リストとして
+  読み込む（無ければ decklist.txt を単一リストとして扱う）。
+  引数で1ファイルを指定した場合は、そのファイルだけを単一リストとして扱う。
+- リストファイル: 1行1カード名（日本語名・英語名どちらでも可、空行と # 始まりの行は無視）。
+  先頭の # コメント行はリストの表示名として使う（例: `# コマンダー新録/定番系`）。
+  ファイル名 list-<id>.txt の <id> がリストIDになる。
+- 同一カードが複数リストにあっても価格取得は1回だけ行い、各カードの所属リストは
+  prices.json の `lists` フィールド（リストIDの配列）に記録する。
+  prices.json のトップレベルにも `lists`（id・表示名・件数）を持たせる。
 - prices.json : 読み込んで当日分（JST日付）の価格ポイントを追記し、書き戻す（冪等）
 - 取得できなかったカードは status に記録し、スクリプト全体は失敗させない
 - あわせて、types（タイプの日本語カテゴリ配列）と colors（カラーアイデンティティー
@@ -27,6 +35,7 @@ prices.json を更新するスクリプト（Python標準ライブラリのみ�
   カードの同一性は product_name 内の 《日本語名/English Name》 表記と card_name で厳密照合する。
 """
 
+import glob
 import json
 import os
 import re
@@ -495,22 +504,111 @@ def update_record(rec, input_name, status, best, matched, today):
     return rec
 
 
-def main(argv):
-    here = os.path.dirname(os.path.abspath(__file__))
-    decklist_path = argv[1] if len(argv) > 1 else os.path.join(here, "decklist.txt")
-    prices_path = argv[2] if len(argv) > 2 else os.path.join(here, "prices.json")
-
-    with open(decklist_path, encoding="utf-8") as f:
-        names = []
-        seen = set()
+def parse_list_file(path, list_id):
+    """
+    リストファイルを読み、(表示名, [カード名...]) を返す。
+    先頭の # コメント行を表示名とし、それ以外の # 行と空行は無視する。
+    同一リスト内の重複は1件にまとめる。
+    """
+    display = None
+    names = []
+    seen = set()
+    with open(path, encoding="utf-8") as f:
         for line in f:
             t = line.strip()
-            if t and not t.startswith("#") and t not in seen:
+            if not t:
+                continue
+            if t.startswith("#"):
+                if display is None:
+                    display = t.lstrip("#").strip() or None
+                continue
+            if t not in seen:
                 seen.add(t)
                 names.append(t)
+    return display or list_id, names
+
+
+def list_id_of(path):
+    """ファイル名 list-<id>.txt からリストIDを取り出す。それ以外は 'decklist'。"""
+    base = os.path.basename(path)
+    if base.startswith("list-") and base.endswith(".txt"):
+        return base[len("list-"):-len(".txt")]
+    return "decklist"
+
+
+def discover_lists(here):
+    """
+    here にある list-*.txt を全て監視リストとして読み込む。
+    無ければ decklist.txt を単一リスト（id='decklist'）として扱う（後方互換）。
+    戻り値: [{"id":..., "name":..., "names":[...]}]
+    """
+    lists = []
+    for path in sorted(glob.glob(os.path.join(here, "list-*.txt"))):
+        lid = list_id_of(path)
+        name, names = parse_list_file(path, lid)
+        lists.append({"id": lid, "name": name, "names": names})
+    if not lists:
+        fallback = os.path.join(here, "decklist.txt")
+        if os.path.exists(fallback):
+            name, names = parse_list_file(fallback, "decklist")
+            lists.append({"id": "decklist", "name": name, "names": names})
+    return lists
+
+
+def assign_lists(data, lists_def):
+    """
+    prices.json の各カードに所属リストIDの配列 `lists` を付け、
+    トップレベルに `lists`（id・表示名・件数）を記録する。
+    価格などの既存フィールドには一切触れない。
+    """
+    def norm(s):
+        return (s or "").strip().lower()
+
+    membership = {}
+    for ld in lists_def:
+        for n in ld["names"]:
+            membership.setdefault(norm(n), set()).add(ld["id"])
+    order = [ld["id"] for ld in lists_def]
+    for rec in data.get("cards", []):
+        ids = set()
+        for key in (rec.get("name_jp"), rec.get("name_en")):
+            if key and norm(key) in membership:
+                ids |= membership[norm(key)]
+        rec["lists"] = [lid for lid in order if lid in ids]
+    data["lists"] = [
+        {"id": ld["id"], "name": ld["name"], "count": len(ld["names"])}
+        for ld in lists_def
+    ]
+    if lists_def:
+        data["list_name"] = lists_def[0]["name"]
+
+
+def main(argv):
+    here = os.path.dirname(os.path.abspath(__file__))
+    prices_path = argv[2] if len(argv) > 2 else os.path.join(here, "prices.json")
+
+    if len(argv) > 1:
+        # 引数で1ファイル指定された場合は、そのファイルだけを単一リストとして扱う
+        lid = list_id_of(argv[1])
+        disp, fnames = parse_list_file(argv[1], lid)
+        lists_def = [{"id": lid, "name": disp, "names": fnames}]
+    else:
+        lists_def = discover_lists(here)
+
+    names = []
+    seen = set()
+    for ld in lists_def:
+        for n in ld["names"]:
+            if n not in seen:
+                seen.add(n)
+                names.append(n)
     if not names:
-        print("decklist が空です", file=sys.stderr)
+        print("監視リストが空です", file=sys.stderr)
         return 1
+    for ld in lists_def:
+        print(f"リスト「{ld['name']}」(id={ld['id']}): {len(ld['names'])} 種")
+    if len(lists_def) > 1:
+        print(f"全リスト合計（重複を除く）: {len(names)} 種")
 
     data = {"list_name": "", "updated_at": None, "cards": []}
     if os.path.exists(prices_path):
@@ -565,6 +663,7 @@ def main(argv):
         elif status != "error":
             print(f"[{i}/{len(names)}] {name}: {status}")
 
+    assign_lists(data, lists_def)
     data["updated_at"] = datetime.now(JST).isoformat(timespec="seconds")
     tmp_path = prices_path + ".tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
