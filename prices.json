@@ -33,6 +33,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "カードショップすずのね",
+    "set": "MAR",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -63,7 +77,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 260,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 260
+    }
+   ]
   },
   {
    "name_jp": "極楽鳥",
@@ -95,6 +123,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 680,
+    "shop": "MTG専門店BellSearch",
+    "set": "M12",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 680
+    }
    ]
   },
   {
@@ -127,6 +169,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -157,7 +213,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 400,
+    "shop": "カードショップすずのね",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
+   ]
   },
   {
    "name_jp": "土地税",
@@ -189,6 +259,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1360,
+    "shop": "トレトク",
+    "set": "BBD",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1360
+    }
    ]
   },
   {
@@ -222,6 +306,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 700,
+    "shop": "カードショップ抜忍",
+    "set": "FUT",
+    "lang": "ITA",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
    ]
   },
   {
@@ -254,6 +352,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1290,
+    "shop": "カードラッシュ",
+    "set": "MKC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1290
+    }
    ]
   },
   {
@@ -286,6 +398,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "カードショップSerra",
+    "set": "M14",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -318,6 +444,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1580,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1580
+    }
    ]
   },
   {
@@ -348,7 +488,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 750,
+    "shop": "カードショップSerra",
+    "set": "CNS",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 750
+    }
+   ]
   },
   {
    "name_jp": "殺し",
@@ -380,6 +534,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "トレトク",
+    "set": "MMQ",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -406,7 +574,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 600,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
+   ]
   },
   {
    "name_jp": "バジリスクの首輪",
@@ -436,7 +618,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 700,
+    "shop": "BIGWEB",
+    "set": "MM3",
+    "lang": "JPN",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
+   ]
   },
   {
    "name_jp": "生ける屍",
@@ -468,6 +664,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 720,
+    "shop": "晴れる屋",
+    "set": "",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 720
+    }
    ]
   },
   {
@@ -500,6 +710,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 200,
+    "shop": "アドバンテージ",
+    "set": "SOS",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 200
+    }
    ]
   },
   {
@@ -533,6 +757,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 690,
+    "shop": "カードラッシュ",
+    "set": "EOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 690
+    }
    ]
   },
   {
@@ -563,7 +801,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 480,
+    "shop": "カードショップSerra",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
+   ]
   },
   {
    "name_jp": "全ては塵",
@@ -593,7 +845,21 @@
    "types": [
     "ソーサリー"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 790,
+    "shop": "カードラッシュ",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 790
+    }
+   ]
   },
   {
    "name_jp": "白鳥の歌",
@@ -625,6 +891,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 2000,
+    "shop": "カードショップBIGRED",
+    "set": "THS",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
    ]
   },
   {
@@ -658,6 +938,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 350,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 350
+    }
    ]
   },
   {
@@ -690,6 +984,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "カードショップ抜忍",
+    "set": "RAV",
+    "lang": "ENG",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -722,6 +1030,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 350,
+    "shop": "カードショップすずのね",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 350
+    }
    ]
   },
   {
@@ -752,7 +1074,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 599,
+    "shop": "ENNDAL GAMES",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 599
+    }
+   ]
   },
   {
    "name_jp": "毒の濁流",
@@ -784,6 +1120,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 560,
+    "shop": "BLACK FROG",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 560
+    }
    ]
   },
   {
@@ -816,6 +1166,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 550,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 550
+    }
    ]
   },
   {
@@ -848,6 +1212,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 150,
+    "shop": "アドバンテージ",
+    "set": "MAR",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 150
+    }
    ]
   },
   {
@@ -878,7 +1256,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 330,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 330
+    }
+   ]
   },
   {
    "name_jp": "水晶の這行器",
@@ -909,7 +1301,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 280,
+    "shop": "BLACK FROG",
+    "set": "",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 280
+    }
+   ]
   },
   {
    "name_jp": "ナザーンの槌",
@@ -939,7 +1345,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 500,
+    "shop": "カードショップ抜忍",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
+   ]
   },
   {
    "name_jp": "野生の心、セルヴァラ",
@@ -971,6 +1391,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "ドラゴンスター",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -1004,6 +1438,20 @@
    "colors": [
     "G",
     "W"
+   ],
+   "wg": {
+    "price": 890,
+    "shop": "カードラッシュ",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 890
+    }
    ]
   },
   {
@@ -1037,6 +1485,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "GOODGAME",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -1070,6 +1532,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 1050,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1050
+    }
    ]
   },
   {
@@ -1103,6 +1579,20 @@
    "colors": [
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 1330,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1330
+    }
    ]
   },
   {
@@ -1135,6 +1625,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "BIGWEB",
+    "set": "MH1",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -1167,6 +1671,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 480,
+    "shop": "カードラッシュ",
+    "set": "MKC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
    ]
   },
   {
@@ -1197,7 +1715,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 480,
+    "shop": "カードラッシュ",
+    "set": "",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
+   ]
   },
   {
    "name_jp": "フェイに呪われた王、コルヴォルド",
@@ -1231,6 +1763,20 @@
     "B",
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 280,
+    "shop": "カードラッシュ",
+    "set": "",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 280
+    }
    ]
   },
   {
@@ -1264,6 +1810,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "トレトク",
+    "set": "THB",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -1297,6 +1857,20 @@
    "colors": [
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 680,
+    "shop": "ゲームショップとど",
+    "set": "THB",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 680
+    }
    ]
   },
   {
@@ -1329,6 +1903,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "カードショップSerra",
+    "set": "FRC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -1361,6 +1949,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "カードショップすずのね",
+    "set": "ZNR",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -1393,6 +1995,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 180,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 180
+    }
    ]
   },
   {
@@ -1425,6 +2041,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1600,
+    "shop": "晴れる屋",
+    "set": "CMR",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1600
+    }
    ]
   },
   {
@@ -1457,6 +2087,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1480,
+    "shop": "ゲームショップとど",
+    "set": "CMR",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1480
+    }
    ]
   },
   {
@@ -1489,6 +2133,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1190,
+    "shop": "MTG専門店BellSearch",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1190
+    }
    ]
   },
   {
@@ -1522,6 +2180,20 @@
    "colors": [
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "BIGWEB",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -1555,6 +2227,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 840,
+    "shop": "晴れる屋",
+    "set": "CMR",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 840
+    }
    ]
   },
   {
@@ -1588,6 +2274,20 @@
    "colors": [
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -1621,6 +2321,20 @@
    "colors": [
     "B",
     "W"
+   ],
+   "wg": {
+    "price": 930,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 930
+    }
    ]
   },
   {
@@ -1651,7 +2365,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 600,
+    "shop": "晴れる屋",
+    "set": "CLB",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
+   ]
   },
   {
    "name_jp": "機を見た護法",
@@ -1683,6 +2411,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 570,
+    "shop": "トレトク",
+    "set": "CMR",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 570
+    }
    ]
   },
   {
@@ -1712,6 +2454,20 @@
    "colors": [
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "ゲームショップとど",
+    "set": "CMR",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -1744,6 +2500,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 50,
+    "shop": "シングルスター",
+    "set": "",
+    "lang": "",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 50
+    }
    ]
   },
   {
@@ -1777,6 +2547,20 @@
    "colors": [
     "B",
     "W"
+   ],
+   "wg": {
+    "price": 300,
+    "shop": "BIGWEB",
+    "set": "SOC",
+    "lang": "ENG",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
    ]
   },
   {
@@ -1810,6 +2594,20 @@
    "colors": [
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "シングルスター",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -1842,6 +2640,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 300,
+    "shop": "シングルスター",
+    "set": "SOC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
    ]
   },
   {
@@ -1875,6 +2687,20 @@
    "colors": [
     "B",
     "W"
+   ],
+   "wg": {
+    "price": 830,
+    "shop": "シングルスター",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 830
+    }
    ]
   },
   {
@@ -1906,7 +2732,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 500,
+    "shop": "カードショップSerra",
+    "set": "DRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
+   ]
   },
   {
    "name_jp": "魔女の診療所",
@@ -1936,7 +2776,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1700,
+    "shop": "シングルスター",
+    "set": "FDC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1700
+    }
+   ]
   },
   {
    "name_jp": "残虐の執政官",
@@ -1968,6 +2822,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 850,
+    "shop": "シングルスター",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 850
+    }
    ]
   },
   {
@@ -2000,6 +2868,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 150,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 150
+    }
    ]
   },
   {
@@ -2031,7 +2913,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 400,
+    "shop": "HOBBY SHOPファミコンくん",
+    "set": "MH2",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
+   ]
   },
   {
    "name_jp": "成長の揺り篭、ヤヴィマヤ",
@@ -2061,7 +2957,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1580,
+    "shop": "カードラッシュ",
+    "set": "MH2",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1580
+    }
+   ]
   },
   {
    "name_jp": "宝物庫",
@@ -2092,7 +3002,21 @@
     "土地",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 300,
+    "shop": "カードショップすずのね",
+    "set": "PIP",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
+   ]
   },
   {
    "name_jp": "サイバードライブの起動者",
@@ -2125,6 +3049,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 300,
+    "shop": "カードショップサトPin",
+    "set": "MAR",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
    ]
   },
   {
@@ -2157,6 +3095,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 350,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 350
+    }
    ]
   },
   {
@@ -2189,6 +3141,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "BIGWEB",
+    "set": "FIC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -2221,6 +3187,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 250,
+    "shop": "カードショップ抜忍",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 250
+    }
    ]
   },
   {
@@ -2253,6 +3233,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1999,
+    "shop": "ENNDAL GAMES",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1999
+    }
    ]
   },
   {
@@ -2283,7 +3277,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 199,
+    "shop": "ENNDAL GAMES",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 199
+    }
+   ]
   },
   {
    "name_jp": "闇市の人脈",
@@ -2315,6 +3323,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 2400,
+    "shop": "スプーキードラゴン",
+    "set": "ACR",
+    "lang": "中(簡)",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2400
+    }
    ]
   },
   {
@@ -2345,7 +3367,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 630,
+    "shop": "GOODGAME",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 630
+    }
+   ]
   },
   {
    "name_jp": "肉裂きの大包丁",
@@ -2377,6 +3413,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 2780,
+    "shop": "カードラッシュ",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2780
+    }
    ]
   },
   {
@@ -2405,6 +3455,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 799,
+    "shop": "ENNDAL GAMES",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 799
+    }
    ]
   },
   {
@@ -2437,6 +3501,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 280,
+    "shop": "トレトク",
+    "set": "BRO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 280
+    }
    ]
   },
   {
@@ -2469,6 +3547,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 380,
+    "shop": "ゲームショップとど",
+    "set": "BRO",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
    ]
   },
   {
@@ -2501,6 +3593,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "カードショップSerra",
+    "set": "ONE",
+    "lang": "",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -2531,7 +3637,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1600,
+    "shop": "BIGWEB",
+    "set": "ONE",
+    "lang": "ENG",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1600
+    }
+   ]
   },
   {
    "name_jp": "巧みな隠蔽",
@@ -2563,6 +3683,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "カードショップはま屋",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -2595,6 +3729,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1760,
+    "shop": "晴れる屋",
+    "set": "MOM",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1760
+    }
    ]
   },
   {
@@ -2627,6 +3775,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 560,
+    "shop": "MTG専門店BellSearch",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 560
+    }
    ]
   },
   {
@@ -2657,7 +3819,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1490,
+    "shop": "カードラッシュ",
+    "set": "SOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1490
+    }
+   ]
   },
   {
    "name_jp": "矢来を上げよ",
@@ -2689,6 +3865,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "晴れる屋",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -2721,6 +3911,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1470,
+    "shop": "BLACK FROG",
+    "set": "CMM",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1470
+    }
    ]
   },
   {
@@ -2753,6 +3957,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 810,
+    "shop": "MTG専門店BellSearch",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 810
+    }
    ]
   },
   {
@@ -2785,6 +4003,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 540,
+    "shop": "MTG専門店BellSearch",
+    "set": "MSC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 540
+    }
    ]
   },
   {
@@ -2815,7 +4047,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1000,
+    "shop": "カードショップSerra",
+    "set": "LCI",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
+   ]
   },
   {
    "name_jp": "潜在能力の波動",
@@ -2843,6 +4089,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "BIGWEB",
+    "set": "LCC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -2875,6 +4135,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 700,
+    "shop": "BIGWEB",
+    "set": "",
+    "lang": "JPN",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
    ]
   },
   {
@@ -2905,7 +4179,21 @@
    "types": [
     "インスタント"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3390,
+    "shop": "ドラゴンスター",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3390
+    }
+   ]
   },
   {
    "name_jp": "バロウゴイフ",
@@ -2937,6 +4225,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 3580,
+    "shop": "カードラッシュ",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3580
+    }
    ]
   },
   {
@@ -2969,6 +4271,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 480,
+    "shop": "カードラッシュ",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
    ]
   },
   {
@@ -2999,7 +4315,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 999,
+    "shop": "ENNDAL GAMES",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 999
+    }
+   ]
   },
   {
    "name_jp": "ラゾテプの採石場",
@@ -3029,7 +4359,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 900,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
+   ]
   },
   {
    "name_jp": "次元の結節点",
@@ -3059,7 +4403,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1500,
+    "shop": "カードショップBIGRED",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
+   ]
   },
   {
    "name_jp": "マダラの鉤爪門",
@@ -3089,7 +4447,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 4480,
+    "shop": "カードラッシュ",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4480
+    }
+   ]
   },
   {
    "name_jp": "茨の吟遊詩人、ベロ",
@@ -3118,6 +4490,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "BIGWEB",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -3135,6 +4521,20 @@
    "colors": [
     "B",
     "G"
+   ],
+   "wg": {
+    "price": 700,
+    "shop": "カードショップSerra",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
    ]
   },
   {
@@ -3169,6 +4569,20 @@
     "G",
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 2620,
+    "shop": "カードショップSerra",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2620
+    }
    ]
   },
   {
@@ -3197,6 +4611,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "カードショップ抜忍",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -3229,6 +4657,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "晴れる屋",
+    "set": "BLC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -3257,6 +4699,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1199,
+    "shop": "ENNDAL GAMES",
+    "set": "BLC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1199
+    }
    ]
   },
   {
@@ -3285,6 +4741,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 300,
+    "shop": "カードショップSerra",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
    ]
   },
   {
@@ -3317,6 +4787,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "ドラゴンスター",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -3345,6 +4829,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 3000,
+    "shop": "カードショップ抜忍",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3000
+    }
    ]
   },
   {
@@ -3361,6 +4859,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "カードショップSerra",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -3389,6 +4901,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 2900,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2900
+    }
    ]
   },
   {
@@ -3421,6 +4947,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 2980,
+    "shop": "ゲームショップとど",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2980
+    }
    ]
   },
   {
@@ -3453,6 +4993,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -3469,6 +5023,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 200,
+    "shop": "BIGWEB",
+    "set": "BLC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 200
+    }
    ]
   },
   {
@@ -3501,6 +5069,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 950,
+    "shop": "トレトク",
+    "set": "BLC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 950
+    }
    ]
   },
   {
@@ -3534,6 +5116,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 1150,
+    "shop": "カードショップサトPin",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1150
+    }
    ]
   },
   {
@@ -3567,6 +5163,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 2700,
+    "shop": "カードショップすずのね",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2700
+    }
    ]
   },
   {
@@ -3599,6 +5209,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "カードショップSerra",
+    "set": "DSC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -3632,6 +5256,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "アドバンテージ",
+    "set": "DSC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -3664,6 +5302,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 360,
+    "shop": "トレトク",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 360
+    }
    ]
   },
   {
@@ -3696,6 +5348,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 1480,
+    "shop": "カードラッシュ",
+    "set": "DSC",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1480
+    }
    ]
   },
   {
@@ -3728,6 +5394,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "ゲームショップとど",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -3760,6 +5440,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 380,
+    "shop": "カードラッシュ",
+    "set": "DSC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
    ]
   },
   {
@@ -3792,6 +5486,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 550,
+    "shop": "HOBBY SHOPファミコンくん",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 550
+    }
    ]
   },
   {
@@ -3824,6 +5532,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 2000,
+    "shop": "ドラゴンスター",
+    "set": "DSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
    ]
   },
   {
@@ -3855,7 +5577,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2800,
+    "shop": "ドラゴンスター",
+    "set": "DSC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2800
+    }
+   ]
   },
   {
    "name_jp": "新たな結束",
@@ -3887,6 +5623,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 960,
+    "shop": "晴れる屋",
+    "set": "DRC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 960
+    }
    ]
   },
   {
@@ -3917,7 +5667,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 480,
+    "shop": "シングルスター",
+    "set": "FDC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
+   ]
   },
   {
    "name_jp": "霊気式増幅器",
@@ -3947,7 +5711,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 250,
+    "shop": "カードショップサトPin",
+    "set": "DRC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 250
+    }
+   ]
   },
   {
    "name_jp": "歩行格納庫の自動機械",
@@ -3978,7 +5756,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1200,
+    "shop": "BIGWEB",
+    "set": "DRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
+   ]
   },
   {
    "name_jp": "先祖の声、ベトー",
@@ -4012,6 +5804,20 @@
     "B",
     "G",
     "W"
+   ],
+   "wg": {
+    "price": 230,
+    "shop": "シングルスター",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 230
+    }
    ]
   },
   {
@@ -4042,6 +5848,20 @@
     "B",
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 2000,
+    "shop": "カードショップSerra",
+    "set": "TDC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
    ]
   },
   {
@@ -4076,6 +5896,20 @@
     "G",
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 2480,
+    "shop": "アドバンテージ",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2480
+    }
    ]
   },
   {
@@ -4108,6 +5942,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 990,
+    "shop": "CARDMAX",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 990
+    }
    ]
   },
   {
@@ -4140,6 +5988,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1199,
+    "shop": "ENNDAL GAMES",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1199
+    }
    ]
   },
   {
@@ -4172,6 +6034,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "ドラゴンスター",
+    "set": "TDC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -4204,6 +6080,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 2000,
+    "shop": "晴れる屋",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
    ]
   },
   {
@@ -4236,6 +6126,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "ドラゴンスター",
+    "set": "TDC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -4268,6 +6172,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "シングルスター",
+    "set": "FDC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -4300,6 +6218,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1399,
+    "shop": "ENNDAL GAMES",
+    "set": "TDC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1399
+    }
    ]
   },
   {
@@ -4332,6 +6264,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 300,
+    "shop": "カードショップすずのね",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 300
+    }
    ]
   },
   {
@@ -4364,6 +6310,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 699,
+    "shop": "ENNDAL GAMES",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 699
+    }
    ]
   },
   {
@@ -4397,6 +6357,20 @@
    "colors": [
     "B",
     "G"
+   ],
+   "wg": {
+    "price": 1700,
+    "shop": "カードショップすずのね",
+    "set": "TDC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1700
+    }
    ]
   },
   {
@@ -4430,6 +6404,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 280,
+    "shop": "カードラッシュ",
+    "set": "FIC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 280
+    }
    ]
   },
   {
@@ -4462,6 +6450,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "カードラッシュ",
+    "set": "FIC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -4494,6 +6496,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 520,
+    "shop": "カードショップSerra",
+    "set": "FIC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 520
+    }
    ]
   },
   {
@@ -4526,6 +6542,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "晴れる屋",
+    "set": "FIC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -4558,6 +6588,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 580,
+    "shop": "カードラッシュ",
+    "set": "FIC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 580
+    }
    ]
   },
   {
@@ -4591,6 +6635,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 230,
+    "shop": "CARDMAX",
+    "set": "EOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 230
+    }
    ]
   },
   {
@@ -4623,6 +6681,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "晴れる屋",
+    "set": "EOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -4651,6 +6723,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "GOODGAME",
+    "set": "EOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -4679,6 +6765,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 680,
+    "shop": "アドバンテージ",
+    "set": "EOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 680
+    }
    ]
   },
   {
@@ -4711,6 +6811,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "ドラゴンスター",
+    "set": "EOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -4743,6 +6857,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 250,
+    "shop": "カードショップ抜忍",
+    "set": "EOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 250
+    }
    ]
   },
   {
@@ -4775,6 +6903,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "カードショップすずのね",
+    "set": "ECC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -4801,7 +6943,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1280,
+    "shop": "カードラッシュ",
+    "set": "ECC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1280
+    }
+   ]
   },
   {
    "name_jp": "渦巻く湿原",
@@ -4834,6 +6990,20 @@
    "colors": [
     "B",
     "G"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "カードショップサトPin",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -4867,6 +7037,20 @@
    "colors": [
     "B",
     "W"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "カードショップサトPin",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -4896,6 +7080,20 @@
    "colors": [
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 1180,
+    "shop": "カードラッシュ",
+    "set": "SOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1180
+    }
    ]
   },
   {
@@ -4929,6 +7127,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "カードショップSerra",
+    "set": "SOC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -4962,6 +7174,20 @@
    "colors": [
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 1190,
+    "shop": "CARDMAX",
+    "set": "SOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1190
+    }
    ]
   },
   {
@@ -4992,7 +7218,21 @@
    "types": [
     "クリーチャー"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 380,
+    "shop": "カードラッシュ",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
+   ]
   },
   {
    "name_jp": "リード評議会",
@@ -5024,6 +7264,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 200,
+    "shop": "ドラゴンスター",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 200
+    }
    ]
   },
   {
@@ -5056,6 +7310,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "カードショップすずのね",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -5089,6 +7357,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "GOODGAME",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -5121,6 +7403,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "GOODGAME",
+    "set": "FRC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -5154,6 +7450,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 450,
+    "shop": "カードショップ抜忍",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
    ]
   },
   {
@@ -5187,6 +7497,20 @@
    "colors": [
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 450,
+    "shop": "カードショップ抜忍",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
    ]
   },
   {
@@ -5220,6 +7544,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 450,
+    "shop": "カードショップ抜忍",
+    "set": "FRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
    ]
   },
   {
@@ -5246,7 +7584,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 900,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
+   ]
   },
   {
    "name_jp": "ジェフリー・チューブ",
@@ -5260,7 +7612,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1000,
+    "shop": "BIGWEB",
+    "set": "TRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
+   ]
   },
   {
    "name_jp": "女王のダイアモンド",
@@ -5286,7 +7652,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2000,
+    "shop": "BIGWEB",
+    "set": "TRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
+   ]
   },
   {
    "name_jp": "秘滝の軍使",
@@ -5318,6 +7698,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 330,
+    "shop": "シングルスター",
+    "set": "XLN",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 330
+    }
    ]
   },
   {
@@ -5348,7 +7742,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1400,
+    "shop": "晴れる屋",
+    "set": "6ED",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
+   ]
   },
   {
    "name_jp": "極上の血",
@@ -5380,6 +7788,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 3999,
+    "shop": "ENNDAL GAMES",
+    "set": "AVR",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3999
+    }
    ]
   },
   {
@@ -5414,6 +7836,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 1600,
+    "shop": "ENNDAL GAMES",
+    "set": "BNG",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1600
+    }
    ]
   },
   {
@@ -5446,6 +7882,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 990,
+    "shop": "ドラゴンスター",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 990
+    }
    ]
   },
   {
@@ -5478,6 +7928,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 2790,
+    "shop": "晴れる屋",
+    "set": "6ED",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2790
+    }
    ]
   },
   {
@@ -5510,6 +7974,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "GOODGAME",
+    "set": "6ED",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -5543,6 +8021,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "晴れる屋",
+    "set": "RNA",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -5576,6 +8068,20 @@
    "colors": [
     "G",
     "U"
+   ],
+   "wg": {
+    "price": 700,
+    "shop": "シングルスター",
+    "set": "TRK",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
    ]
   },
   {
@@ -5609,6 +8115,20 @@
    "colors": [
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "シングルスター",
+    "set": "TRK",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -5641,6 +8161,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 760,
+    "shop": "トレトク",
+    "set": "EVE",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 760
+    }
    ]
   },
   {
@@ -5674,6 +8208,20 @@
    "colors": [
     "B",
     "W"
+   ],
+   "wg": {
+    "price": 730,
+    "shop": "シングルスター",
+    "set": "TRK",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 730
+    }
    ]
   },
   {
@@ -5707,6 +8255,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 720,
+    "shop": "トレトク",
+    "set": "GTC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 720
+    }
    ]
   },
   {
@@ -5740,6 +8302,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 640,
+    "shop": "晴れる屋",
+    "set": "GTC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 640
+    }
    ]
   },
   {
@@ -5773,6 +8349,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "BIGWEB",
+    "set": "GRN",
+    "lang": "JPN",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -5806,6 +8396,20 @@
    "colors": [
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 960,
+    "shop": "トレトク",
+    "set": "RTR",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 960
+    }
    ]
   },
   {
@@ -5838,6 +8442,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 890,
+    "shop": "トレトク",
+    "set": "ICE",
+    "lang": "ENG",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 890
+    }
    ]
   },
   {
@@ -5868,7 +8486,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2000,
+    "shop": "晴れる屋",
+    "set": "MH3",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
+   ]
   },
   {
    "name_jp": "溢れかえる岸辺",
@@ -5898,7 +8530,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2100,
+    "shop": "晴れる屋",
+    "set": "KTK",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2100
+    }
+   ]
   },
   {
    "name_jp": "汚染された三角州",
@@ -5928,7 +8574,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3000,
+    "shop": "BIGWEB",
+    "set": "KTK",
+    "lang": "JPN",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3000
+    }
+   ]
   },
   {
    "name_jp": "吹きさらしの荒野",
@@ -5958,7 +8618,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1680,
+    "shop": "カードラッシュ",
+    "set": "MH3",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1680
+    }
+   ]
   },
   {
    "name_jp": "樹木茂る山麓",
@@ -5988,7 +8662,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2280,
+    "shop": "カードラッシュ",
+    "set": "KTK",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2280
+    }
+   ]
   },
   {
    "name_jp": "幻影の像",
@@ -6020,6 +8708,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 680,
+    "shop": "高岡サブカルチャーズ",
+    "set": "SPG",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 680
+    }
    ]
   },
   {
@@ -6050,7 +8752,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 480,
+    "shop": "晴れる屋",
+    "set": "ZEN",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
+   ]
   },
   {
    "name_jp": "乾燥台地",
@@ -6080,7 +8796,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3780,
+    "shop": "カードラッシュ",
+    "set": "MM3",
+    "lang": "ENG",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3780
+    }
+   ]
   },
   {
    "name_jp": "湿地の干潟",
@@ -6110,7 +8840,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3380,
+    "shop": "カードラッシュ",
+    "set": "ZEN",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3380
+    }
+   ]
   },
   {
    "name_jp": "霧深い雨林",
@@ -6140,7 +8884,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 4480,
+    "shop": "カードラッシュ",
+    "set": "MH2",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4480
+    }
+   ]
   },
   {
    "name_jp": "沸騰する小湖",
@@ -6170,7 +8928,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3780,
+    "shop": "トレトク",
+    "set": "MM3",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3780
+    }
+   ]
   },
   {
    "name_jp": "新緑の地下墓地",
@@ -6200,7 +8972,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3500,
+    "shop": "BIGWEB",
+    "set": "",
+    "lang": "JPN",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3500
+    }
+   ]
   },
   {
    "name_jp": "色あせた城塞",
@@ -6230,7 +9016,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 950,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 950
+    }
+   ]
   },
   {
    "name_jp": "草むした墓",
@@ -6263,6 +9063,20 @@
    "colors": [
     "B",
     "G"
+   ],
+   "wg": {
+    "price": 700,
+    "shop": "アドバンテージ",
+    "set": "TRK",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 700
+    }
    ]
   },
   {
@@ -6296,6 +9110,20 @@
    "colors": [
     "G",
     "W"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "アドバンテージ",
+    "set": "TRK",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -6328,6 +9156,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "カードショップSerra",
+    "set": "PLC",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -6357,6 +9199,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "カードショップBIGRED",
+    "set": "THS",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -6387,7 +9243,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 800,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
+   ]
   },
   {
    "name_jp": "悪意の大梟",
@@ -6421,6 +9291,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 840,
+    "shop": "トレトク",
+    "set": "C16",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 840
+    }
    ]
   },
   {
@@ -6453,6 +9337,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 190,
+    "shop": "CARDMAX",
+    "set": "RVR",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 190
+    }
    ]
   },
   {
@@ -6485,6 +9383,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 2480,
+    "shop": "カードラッシュ",
+    "set": "MAR",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2480
+    }
    ]
   },
   {
@@ -6518,6 +9430,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "カードラッシュ",
+    "set": "CLB",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -6551,6 +9477,20 @@
    "colors": [
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "カードショップSerra",
+    "set": "MH1",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -6584,6 +9524,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 540,
+    "shop": "GOODGAME",
+    "set": "TLE",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 540
+    }
    ]
   },
   {
@@ -6612,6 +9566,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 2700,
+    "shop": "カードショップサトPin",
+    "set": "C19",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2700
+    }
    ]
   },
   {
@@ -6644,6 +9612,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 5500,
+    "shop": "カードショップサトPin",
+    "set": "ELD",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 5500
+    }
    ]
   },
   {
@@ -6676,6 +9658,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 9980,
+    "shop": "カードラッシュ",
+    "set": "CMM",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 9980
+    }
    ]
   },
   {
@@ -6708,6 +9704,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 3800,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3800
+    }
    ]
   },
   {
@@ -6740,6 +9750,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 11800,
+    "shop": "カードラッシュ",
+    "set": "",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 11800
+    }
    ]
   },
   {
@@ -6772,6 +9796,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "アドバンテージ",
+    "set": "VOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -6802,7 +9840,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2430,
+    "shop": "トレトク",
+    "set": "NCC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2430
+    }
+   ]
   },
   {
    "name_jp": "千の顔の逆嶋",
@@ -6834,6 +9886,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 2500,
+    "shop": "ドラゴンスター",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2500
+    }
    ]
   },
   {
@@ -6866,6 +9932,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "ドラゴンスター",
+    "set": "CMR",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -6898,6 +9978,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 4400,
+    "shop": "カードショップ抜忍",
+    "set": "CLB",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4400
+    }
    ]
   },
   {
@@ -6931,6 +10025,20 @@
    "colors": [
     "B",
     "G"
+   ],
+   "wg": {
+    "price": 850,
+    "shop": "シングルスター",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 850
+    }
    ]
   },
   {
@@ -6964,6 +10072,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 150,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 150
+    }
    ]
   },
   {
@@ -6996,6 +10118,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 660,
+    "shop": "トレトク",
+    "set": "WOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 660
+    }
    ]
   },
   {
@@ -7028,6 +10164,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1880,
+    "shop": "カードラッシュ",
+    "set": "AFC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1880
+    }
    ]
   },
   {
@@ -7056,6 +10206,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "晴れる屋",
+    "set": "SPG",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -7088,6 +10252,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 2999,
+    "shop": "ENNDAL GAMES",
+    "set": "AFC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2999
+    }
    ]
   },
   {
@@ -7120,6 +10298,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 780,
+    "shop": "カードラッシュ",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 780
+    }
    ]
   },
   {
@@ -7152,6 +10344,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 2400,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2400
+    }
    ]
   },
   {
@@ -7184,6 +10390,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 810,
+    "shop": "GOODGAME",
+    "set": "AFC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 810
+    }
    ]
   },
   {
@@ -7216,6 +10436,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1480,
+    "shop": "カードラッシュ",
+    "set": "AFC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1480
+    }
    ]
   },
   {
@@ -7248,6 +10482,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -7280,6 +10528,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "カードショップSerra",
+    "set": "AFC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -7313,6 +10575,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "カードラッシュ",
+    "set": "AFC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -7346,6 +10622,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 2480,
+    "shop": "カードラッシュ",
+    "set": "AFC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2480
+    }
    ]
   },
   {
@@ -7379,6 +10669,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 1900,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1900
+    }
    ]
   },
   {
@@ -7412,6 +10716,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "カードショップSerra",
+    "set": "AFC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -7444,6 +10762,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 280,
+    "shop": "トレトク",
+    "set": "VOW",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 280
+    }
    ]
   },
   {
@@ -7476,6 +10808,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "アドバンテージ",
+    "set": "VOC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -7508,6 +10854,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 180,
+    "shop": "アドバンテージ",
+    "set": "MAR",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 180
+    }
    ]
   },
   {
@@ -7540,6 +10900,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 340,
+    "shop": "トレトク",
+    "set": "NEO",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 340
+    }
    ]
   },
   {
@@ -7572,6 +10946,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -7604,6 +10992,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1380,
+    "shop": "カードラッシュ",
+    "set": "NEC",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1380
+    }
    ]
   },
   {
@@ -7638,6 +11040,20 @@
     "B",
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "カードショップSerra",
+    "set": "NCC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -7670,6 +11086,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "ドラゴンスター",
+    "set": "NCC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -7702,6 +11132,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1900,
+    "shop": "カードショップ抜忍",
+    "set": "MKC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1900
+    }
    ]
   },
   {
@@ -7734,6 +11178,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1390,
+    "shop": "トレトク",
+    "set": "NCC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1390
+    }
    ]
   },
   {
@@ -7766,6 +11224,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1440,
+    "shop": "晴れる屋",
+    "set": "NCC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1440
+    }
    ]
   },
   {
@@ -7798,6 +11270,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "GOODGAME",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -7830,6 +11316,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "カードショップBIGRED",
+    "set": "NCC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -7862,6 +11362,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 680,
+    "shop": "トレトク",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 680
+    }
    ]
   },
   {
@@ -7894,6 +11408,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "トレトク",
+    "set": "DMC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -7928,6 +11456,20 @@
     "B",
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 1499,
+    "shop": "ENNDAL GAMES",
+    "set": "DMC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1499
+    }
    ]
   },
   {
@@ -7961,6 +11503,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 999,
+    "shop": "ENNDAL GAMES",
+    "set": "DMC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 999
+    }
    ]
   },
   {
@@ -7997,6 +11553,20 @@
     "R",
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "カードラッシュ",
+    "set": "DMC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -8027,7 +11597,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 580,
+    "shop": "カードラッシュ",
+    "set": "DMC",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 580
+    }
+   ]
   },
   {
    "name_jp": "操舵エンジン",
@@ -8058,7 +11642,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 4000,
+    "shop": "BIGWEB",
+    "set": "DMC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4000
+    }
+   ]
   },
   {
    "name_jp": "工匠の主任、ウルザ",
@@ -8076,6 +11674,20 @@
     "B",
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 799,
+    "shop": "ENNDAL GAMES",
+    "set": "BRC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 799
+    }
    ]
   },
   {
@@ -8108,6 +11720,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "ドラゴンスター",
+    "set": "BRC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -8139,7 +11765,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 599,
+    "shop": "ENNDAL GAMES",
+    "set": "BRC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 599
+    }
+   ]
   },
   {
    "name_jp": "根の道の浄化師",
@@ -8171,6 +11811,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 410,
+    "shop": "トレトク",
+    "set": "BRC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 410
+    }
    ]
   },
   {
@@ -8201,7 +11855,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2580,
+    "shop": "カードラッシュ",
+    "set": "BRC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2580
+    }
+   ]
   },
   {
    "name_jp": "ノーンの聖歌隊長",
@@ -8233,6 +11901,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 730,
+    "shop": "シングルスター",
+    "set": "FDC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 730
+    }
    ]
   },
   {
@@ -8265,6 +11947,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "ドラゴンスター",
+    "set": "ONC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -8297,6 +11993,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "カードショップはま屋",
+    "set": "ONC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -8327,7 +12037,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 900,
+    "shop": "GOODGAME",
+    "set": "ONC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
+   ]
   },
   {
    "name_jp": "騎士の団結",
@@ -8359,6 +12083,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 2200,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "VG",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2200
+    }
    ]
   },
   {
@@ -8392,6 +12130,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "カードショップSerra",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -8424,6 +12176,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 2180,
+    "shop": "カードラッシュ",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2180
+    }
    ]
   },
   {
@@ -8456,6 +12222,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 450,
+    "shop": "トレトク",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
    ]
   },
   {
@@ -8488,6 +12268,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 560,
+    "shop": "晴れる屋",
+    "set": "MOC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 560
+    }
    ]
   },
   {
@@ -8520,6 +12314,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "晴れる屋",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -8552,6 +12360,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "ドラゴンスター",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -8584,6 +12406,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "BIGWEB",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -8616,6 +12452,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 2120,
+    "shop": "トレトク",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2120
+    }
    ]
   },
   {
@@ -8649,6 +12499,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 380,
+    "shop": "晴れる屋",
+    "set": "MOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
    ]
   },
   {
@@ -8681,6 +12545,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "カードショップSerra",
+    "set": "HOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -8713,6 +12591,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 4000,
+    "shop": "晴れる屋",
+    "set": "LTC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4000
+    }
    ]
   },
   {
@@ -8745,6 +12637,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1800,
+    "shop": "晴れる屋",
+    "set": "LTC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1800
+    }
    ]
   },
   {
@@ -8777,6 +12683,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 850,
+    "shop": "トレトク",
+    "set": "LTC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 850
+    }
    ]
   },
   {
@@ -8809,6 +12729,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1290,
+    "shop": "カードラッシュ",
+    "set": "LTC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1290
+    }
    ]
   },
   {
@@ -8838,6 +12772,20 @@
    "colors": [
     "G",
     "W"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -8855,6 +12803,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 1780,
+    "shop": "カードラッシュ",
+    "set": "LTC",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1780
+    }
    ]
   },
   {
@@ -8885,6 +12847,20 @@
     "B",
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 330,
+    "shop": "トレトク",
+    "set": "LTC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 330
+    }
    ]
   },
   {
@@ -8918,6 +12894,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -8951,6 +12941,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 80,
+    "shop": "カードラッシュ",
+    "set": "MSC",
+    "lang": "JPN",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 80
+    }
    ]
   },
   {
@@ -8985,6 +12989,20 @@
     "B",
     "R",
     "U"
+   ],
+   "wg": {
+    "price": 1600,
+    "shop": "BIGWEB",
+    "set": "LTC",
+    "lang": "ENG",
+    "condition": "GD",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1600
+    }
    ]
   },
   {
@@ -9017,6 +13035,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 1000,
+    "shop": "カードショップ抜忍",
+    "set": "HOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1000
+    }
    ]
   },
   {
@@ -9047,7 +13079,21 @@
    "types": [
     "クリーチャー"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 1620,
+    "shop": "GOODGAME",
+    "set": "CMM",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1620
+    }
+   ]
   },
   {
    "name_jp": "エルドラージ覚醒",
@@ -9077,7 +13123,21 @@
    "types": [
     "ソーサリー"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 3980,
+    "shop": "アドバンテージ",
+    "set": "CMM",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3980
+    }
+   ]
   },
   {
    "name_jp": "跳ね回るシケイダ",
@@ -9107,7 +13167,21 @@
    "types": [
     "クリーチャー"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 2500,
+    "shop": "BIGWEB",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2500
+    }
+   ]
   },
   {
    "name_jp": "幾何学の戦術家、テヨ",
@@ -9135,7 +13209,8 @@
    ],
    "colors": [
     "W"
-   ]
+   ],
+   "wg": null
   },
   {
    "name_jp": "覆面の審問官、ヴロノース",
@@ -9151,6 +13226,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 3000,
+    "shop": "カードショップサトPin",
+    "set": "CMM",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3000
+    }
    ]
   },
   {
@@ -9179,6 +13268,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "ゲームショップとど",
+    "set": "CMM",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -9212,6 +13315,20 @@
    "colors": [
     "B",
     "U"
+   ],
+   "wg": {
+    "price": 380,
+    "shop": "晴れる屋",
+    "set": "WOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
    ]
   },
   {
@@ -9244,6 +13361,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 400,
+    "shop": "晴れる屋",
+    "set": "WOC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 400
+    }
    ]
   },
   {
@@ -9276,6 +13407,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 960,
+    "shop": "晴れる屋",
+    "set": "WOC",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 960
+    }
    ]
   },
   {
@@ -9308,6 +13453,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "GOODGAME",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -9340,6 +13499,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -9370,7 +13543,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 5500,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 5500
+    }
+   ]
   },
   {
    "name_jp": "アストリッド・ペス",
@@ -9402,6 +13589,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "晴れる屋",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -9434,6 +13635,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 380,
+    "shop": "晴れる屋",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 380
+    }
    ]
   },
   {
@@ -9466,6 +13681,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 3000,
+    "shop": "ドラゴンスター",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3000
+    }
    ]
   },
   {
@@ -9498,6 +13727,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1980,
+    "shop": "BLACK FROG",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1980
+    }
    ]
   },
   {
@@ -9531,6 +13774,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 3399,
+    "shop": "ENNDAL GAMES",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3399
+    }
    ]
   },
   {
@@ -9563,6 +13820,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 299,
+    "shop": "ENNDAL GAMES",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 299
+    }
    ]
   },
   {
@@ -9595,6 +13866,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 3999,
+    "shop": "ENNDAL GAMES",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3999
+    }
    ]
   },
   {
@@ -9627,6 +13912,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "BIGWEB",
+    "set": "SPG",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -9659,6 +13958,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 2000,
+    "shop": "ENNDAL GAMES",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2000
+    }
    ]
   },
   {
@@ -9691,6 +14004,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 660,
+    "shop": "トレトク",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 660
+    }
    ]
   },
   {
@@ -9723,6 +14050,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "ドラゴンスター",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1200
+    }
    ]
   },
   {
@@ -9755,6 +14096,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1999,
+    "shop": "ENNDAL GAMES",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1999
+    }
    ]
   },
   {
@@ -9787,6 +14142,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1360,
+    "shop": "トレトク",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1360
+    }
    ]
   },
   {
@@ -9819,6 +14188,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 200,
+    "shop": "カードショップSerra",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 200
+    }
    ]
   },
   {
@@ -9852,6 +14235,20 @@
    "colors": [
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 800,
+    "shop": "カードショップサトPin",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 800
+    }
    ]
   },
   {
@@ -9885,6 +14282,20 @@
    "colors": [
     "B",
     "R"
+   ],
+   "wg": {
+    "price": 720,
+    "shop": "GOODGAME",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 720
+    }
    ]
   },
   {
@@ -9918,6 +14329,20 @@
    "colors": [
     "G",
     "W"
+   ],
+   "wg": {
+    "price": 230,
+    "shop": "シングルスター",
+    "set": "WHO",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 230
+    }
    ]
   },
   {
@@ -9949,7 +14374,21 @@
     "クリーチャー",
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 5200,
+    "shop": "トレトク",
+    "set": "WHO",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 5200
+    }
+   ]
   },
   {
    "name_jp": "輝ける歩く彫像",
@@ -9982,6 +14421,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "CARDSHOP黒枠",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -10014,6 +14467,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 480,
+    "shop": "シングルスター",
+    "set": "LCC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 480
+    }
    ]
   },
   {
@@ -10046,6 +14513,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 5999,
+    "shop": "ENNDAL GAMES",
+    "set": "LCC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 5999
+    }
    ]
   },
   {
@@ -10074,6 +14555,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "晴れる屋",
+    "set": "",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -10090,6 +14585,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 500,
+    "shop": "BIGWEB",
+    "set": "LCC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 500
+    }
    ]
   },
   {
@@ -10122,6 +14631,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 600,
+    "shop": "ドラゴンスター",
+    "set": "LCC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 600
+    }
    ]
   },
   {
@@ -10154,6 +14677,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 880,
+    "shop": "ゲームショップとど",
+    "set": "LCC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 880
+    }
    ]
   },
   {
@@ -10186,6 +14723,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 2780,
+    "shop": "カードラッシュ",
+    "set": "MKC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2780
+    }
    ]
   },
   {
@@ -10218,6 +14769,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 590,
+    "shop": "カードラッシュ",
+    "set": "MKC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 590
+    }
    ]
   },
   {
@@ -10252,6 +14817,20 @@
     "B",
     "R",
     "W"
+   ],
+   "wg": {
+    "price": 450,
+    "shop": "シングルスター",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
    ]
   },
   {
@@ -10284,6 +14863,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 1400,
+    "shop": "カードショップ抜忍",
+    "set": "OTC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1400
+    }
    ]
   },
   {
@@ -10316,6 +14909,20 @@
    ],
    "colors": [
     "B"
+   ],
+   "wg": {
+    "price": 750,
+    "shop": "カードショップSerra",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 750
+    }
    ]
   },
   {
@@ -10344,6 +14951,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "カードショップSerra",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -10374,7 +14995,21 @@
    "types": [
     "土地"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 450,
+    "shop": "シングルスター",
+    "set": "OTC",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 450
+    }
+   ]
   },
   {
    "name_jp": "最強の土のベンダー、トフ",
@@ -10407,6 +15042,20 @@
    "colors": [
     "G",
     "R"
+   ],
+   "wg": {
+    "price": 2500,
+    "shop": "カードショップ抜忍",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "EX",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 2500
+    }
    ]
   },
   {
@@ -10439,6 +15088,20 @@
    ],
    "colors": [
     "W"
+   ],
+   "wg": {
+    "price": 900,
+    "shop": "GOODGAME",
+    "set": "TLE",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 900
+    }
    ]
   },
   {
@@ -10471,6 +15134,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1300,
+    "shop": "カードショップ抜忍",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1300
+    }
    ]
   },
   {
@@ -10503,6 +15180,20 @@
    ],
    "colors": [
     "R"
+   ],
+   "wg": {
+    "price": 1080,
+    "shop": "GOODGAME",
+    "set": "TLE",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1080
+    }
    ]
   },
   {
@@ -10535,6 +15226,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 1480,
+    "shop": "アドバンテージ",
+    "set": "TLE",
+    "lang": "JPN",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1480
+    }
    ]
   },
   {
@@ -10567,6 +15272,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 6000,
+    "shop": "GOODGAME",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 6000
+    }
    ]
   },
   {
@@ -10603,6 +15322,20 @@
     "R",
     "U",
     "W"
+   ],
+   "wg": {
+    "price": 1500,
+    "shop": "カードショップすずのね",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1500
+    }
    ]
   },
   {
@@ -10635,6 +15368,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 5000,
+    "shop": "GOODGAME",
+    "set": "TLE",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 5000
+    }
    ]
   },
   {
@@ -10667,6 +15414,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 80,
+    "shop": "カードショップ抜忍",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 80
+    }
    ]
   },
   {
@@ -10699,6 +15460,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 180,
+    "shop": "シングルスター",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 180
+    }
    ]
   },
   {
@@ -10731,6 +15506,20 @@
    ],
    "colors": [
     "U"
+   ],
+   "wg": {
+    "price": 1780,
+    "shop": "カードラッシュ",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "EX+",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 1780
+    }
    ]
   },
   {
@@ -10763,6 +15552,20 @@
    ],
    "colors": [
     "G"
+   ],
+   "wg": {
+    "price": 790,
+    "shop": "CARDMAX",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 790
+    }
    ]
   },
   {
@@ -10793,7 +15596,21 @@
    "types": [
     "アーティファクト"
    ],
-   "colors": []
+   "colors": [],
+   "wg": {
+    "price": 350,
+    "shop": "カードショップ抜忍",
+    "set": "TMC",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-03"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-03",
+     "price": 350
+    }
+   ]
   }
  ]
 }

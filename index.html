@@ -163,6 +163,14 @@
   .badge.nostock { background: rgba(255, 196, 0, 0.15); color: #ffc400; }
   .card .meta { color: var(--muted); font-size: 0.78rem; word-break: break-all; }
   .card .first { color: var(--muted); font-size: 0.8rem; }
+  .card .wg { font-size: 0.95rem; font-weight: 700; margin-top: 2px; }
+  .card .wg .wg-shop { color: var(--muted); font-size: 0.8rem; font-weight: 400; }
+  .card .wg-sub { color: var(--muted); font-size: 0.76rem; font-weight: 400; }
+  .card .wg-diff { font-size: 0.78rem; font-weight: 400; }
+  .card .wg-diff.up { color: var(--up); }
+  .card .wg-diff.down { color: var(--down); }
+  .card .wg-diff.flat { color: var(--flat); }
+  .card .wg-none { color: var(--muted); font-size: 0.85rem; font-weight: 400; margin-top: 2px; }
   .card a.shop {
     margin-top: auto;
     color: var(--accent);
@@ -259,7 +267,7 @@
   </main>
 
   <footer>
-    <p>価格は晴れる屋の販売価格（日本語版・NM・在庫あり最安）です。在庫なしのカードには、最後に在庫があった時点の価格を表示しています。このページは prices.json を読み込んで表示しています。</p>
+    <p>価格は晴れる屋の販売価格（日本語版・NM・在庫あり最安）です。在庫なしのカードには、最後に在庫があった時点の価格を表示しています。「WG最安」は Wisdom Guild に掲載されている出品のうち、在庫があるものの最安値とその販売ショップです。このページは prices.json を読み込んで表示しています。</p>
   </footer>
 </div>
 
@@ -371,6 +379,39 @@ function diffOf(card) {
   return { amount: d, pct: card.prev_price ? (d / card.prev_price) * 100 : 0 };
 }
 
+function wgDiffOf(card) {
+  const h = (card.wg_history || []).filter((x) => x && x.price != null);
+  if (h.length < 2) return null;
+  const last = h[h.length - 1];
+  for (let i = h.length - 2; i >= 0; i--) {
+    if (h[i].date !== last.date) {
+      const d = last.price - h[i].price;
+      return { amount: d, pct: h[i].price ? (d / h[i].price) * 100 : 0 };
+    }
+  }
+  return null;
+}
+
+function wgHtml(card) {
+  const w = card.wg;
+  if (!w) {
+    return '<div class="wg-none">WG：なし</div>';
+  }
+  const sub = [w.lang, w.condition, w.set].filter(Boolean).join(" / ");
+  let html = '<div class="wg">WG最安 ' + yen(w.price) +
+    ' <span class="wg-shop">（' + esc(w.shop || "") + "）</span>";
+  const d = wgDiffOf(card);
+  if (d) {
+    const cls = d.amount > 0 ? "up" : d.amount < 0 ? "down" : "flat";
+    html += ' <span class="wg-diff ' + cls + '">WG前回比 ' + signedYen(d.amount) +
+      "（" + signedPct(d.pct) + "）</span>";
+  }
+  if (sub) {
+    html += '<div class="wg-sub">' + esc(sub) + "</div>";
+  }
+  return html + "</div>";
+}
+
 function renderSummary() {
   const priced = CARDS.filter((c) => c.status === "priced" && c.current);
   const noStock = CARDS.filter((c) => c.status !== "priced");
@@ -455,7 +496,7 @@ function cardHtml(card) {
     '<div class="name-jp">' + esc(nameJp) + "</div>" +
     '<div class="name-en">' + esc(nameEn) + "</div>" +
     typeHtml +
-    priceHtml + badgeHtml + firstHtml + meta + link +
+    priceHtml + badgeHtml + wgHtml(card) + firstHtml + meta + link +
     "</div></article>";
 }
 

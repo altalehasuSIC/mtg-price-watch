@@ -13,6 +13,11 @@ prices.json を更新するスクリプト（Python標準ライブラリのみ�
 - あわせて、types（タイプの日本語カテゴリ配列）と colors（カラーアイデンティティー
   W/U/B/R/G の配列）が無いカードにだけ、Scryfall からタイプ・色情報を付与する。
   Scryfall の取得に失敗しても価格取得全体は失敗させない。
+- Wisdom Guild（WG）の最安値も取得する: wonder.wisdom-guild.net の価格ページ
+  （/price/<英語名>/）に出品フィルタ stock_gt=1（在庫1枚以上）を適用した
+  価格テーブルから最安の出品を選び、wg {price, shop, set, lang, condition, date}
+  と wg_history（日次価格）に記録する。WGにページが無い・在庫あり出品が無い
+  カードは wg を null とする。通信エラーの場合は既存の wg を保持する。
 
 取得経路（晴れる屋の検索画面が使っているものと同じ Solr 系 API）:
     GET https://www.hareruyamtg.com/ja/products/search/unisearch_api
@@ -31,6 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 
 JST = timezone(timedelta(hours=9))
 BASE = "https://www.hareruyamtg.com"
@@ -46,6 +52,9 @@ MAX_PAGES = 10
 
 SCRYFALL_API = "https://api.scryfall.com/cards/named"
 SCRYFALL_SLEEP_SEC = 0.12   # Scryfall の推奨間隔（100ms以上）
+
+WG_BASE = "https://wonder.wisdom-guild.net/price/"
+WG_SLEEP_SEC = 0.6          # リクエスト間隔（0.5秒以上空ける）
 # type_line の主要タイプ → 日本語カテゴリ（この並び順で types 配列を作る）
 TYPE_MAP = [
     ("Creature", "クリーチャー"),
@@ -254,6 +263,160 @@ def enrich_record(rec):
         rec["types"], rec["colors"] = result
 
 
+def http_get_text(url):
+    """HTML を GET する。失敗時は例外。"""
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "text/html, */*",
+    })
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def get_text_with_retry(url, tries=2):
+    last = None
+    for i in range(tries):
+        try:
+            return http_get_text(url)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                raise
+            last = e
+            if i + 1 < tries:
+                time.sleep(2.0)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            if i + 1 < tries:
+                time.sleep(2.0)
+    raise last
+
+
+class _WGRowParser(HTMLParser):
+    """価格テーブル（table-main）の行をセルテキストのリストとして集める。"""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows = []
+        self._row = None
+        self._cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self._row = []
+        elif tag in ("td", "th") and self._row is not None:
+            self._cell = []
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self._cell is not None:
+            text = re.sub(r"\s+", " ", "".join(self._cell)).strip()
+            self._row.append(text)
+            self._cell = None
+        elif tag == "tr" and self._row is not None:
+            if self._row:
+                self.rows.append(self._row)
+            self._row = None
+
+    def handle_data(self, data):
+        if self._cell is not None:
+            self._cell.append(data)
+
+
+def parse_wg_rows(html):
+    """
+    WG価格ページの HTML から出品行を抽出する。
+    列の対応（実測で確定）: [0]ショップ [1]価格 [2]セット [3]言語 [4]在庫
+    [5]状態サブ（通常は空） [6]状態 [7]売り場 [8]最終更新 [9]最終チェック
+    在庫は「なし」（在庫なし）または「N 枚」（在庫数）。
+    """
+    idx = html.find('name="ptable"')
+    if idx < 0:
+        return []
+    sub = html[idx:]
+    tstart = sub.find('<table class="table-main"')
+    if tstart < 0:
+        return []
+    tend = sub.find("</table>", tstart)
+    if tend < 0:
+        return []
+    parser = _WGRowParser()
+    parser.feed(sub[tstart:tend])
+    out = []
+    for cells in parser.rows:
+        if len(cells) < 7:
+            continue
+        m = re.search(r"[\d,]+", cells[1])
+        if not m:
+            continue  # ヘッダー行など価格が無い行は読み飛ばす
+        price = int(m.group(0).replace(",", ""))
+        stock_text = cells[4]
+        in_stock = stock_text != "なし" and "枚" in stock_text
+        out.append({
+            "shop": cells[0],
+            "price": price,
+            "set": cells[2],
+            "lang": cells[3],
+            "in_stock": in_stock,
+            "condition": cells[6] or (cells[5] if len(cells) > 5 else ""),
+        })
+    return out
+
+
+def fetch_wg_cheapest(name_en):
+    """
+    Wisdom Guild で「在庫がある出品の中で最安」の出品を返す。
+    価格ページに stock_gt=1（在庫1枚以上）フィルタを適用して取得する
+    （結果は価格昇順ソート。念のためページ内の全行から最小を取る）。
+    ページが無い・在庫あり出品が無い場合は None。通信エラーは例外。
+    """
+    if not name_en:
+        return None
+    url = WG_BASE + urllib.parse.quote_plus(name_en.strip()) + "/?stock_gt=1"
+    try:
+        html = get_text_with_retry(url)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    best = None
+    for row in parse_wg_rows(html):
+        if not row["in_stock"]:
+            continue
+        if best is None or row["price"] < best["price"]:
+            best = row
+    return best
+
+
+def update_wg(rec, today):
+    """
+    WG最安を取得して rec['wg'] と rec['wg_history'] を更新する。
+    戻り値: 'ok'（取得できた）| 'none'（ページなし/在庫あり出品なし）| 'error'
+    通信エラー時は既存の wg / wg_history を保持する（上書きしない）。
+    """
+    try:
+        time.sleep(WG_SLEEP_SEC)
+        best = fetch_wg_cheapest(rec.get("name_en"))
+    except Exception as e:  # noqa: BLE001
+        print(f"  [warn] WG取得に失敗 ({rec.get('name_en')}): {e}")
+        return "error"
+    if best is None:
+        rec["wg"] = None
+        return "none"
+    rec["wg"] = {
+        "price": best["price"],
+        "shop": best["shop"],
+        "set": best["set"],
+        "lang": best["lang"],
+        "condition": best["condition"],
+        "date": today,
+    }
+    hist = rec.setdefault("wg_history", [])
+    if hist and hist[-1].get("date") == today:
+        hist[-1]["price"] = best["price"]  # 同日再実行は上書き（冪等）
+    else:
+        hist.append({"date": today, "price": best["price"]})
+    return "ok"
+
+
 def fetch_cheapest(name, translator):
     """
     1カード分の最安（日本語版・NM・在庫あり）を取得する。
@@ -367,6 +530,7 @@ def main(argv):
     translator = NameTranslator()
     today = datetime.now(JST).strftime("%Y-%m-%d")
     counts = {"priced": 0, "no_stock": 0, "not_found": 0, "error": 0}
+    wg_counts = {"ok": 0, "none": 0, "error": 0}
 
     for i, name in enumerate(names, 1):
         rec = index.get(norm(name))
@@ -391,6 +555,8 @@ def main(argv):
             print(f"[{i}/{len(names)}] {name}: ERROR {e}")
         update_record(rec, name, status, best, matched, today)
         enrich_record(rec)  # types/colors が無いカードだけ Scryfall で付与
+        wg_status = update_wg(rec, today)  # WG最安も取得（エラー時は既存保持）
+        wg_counts[wg_status] = wg_counts.get(wg_status, 0) + 1
         counts[status] = counts.get(status, 0) + 1
         if status == "priced":
             cur = rec["current"]
@@ -410,6 +576,9 @@ def main(argv):
           f"在庫なし {counts.get('no_stock', 0)} / "
           f"未解決 {counts.get('not_found', 0)} / "
           f"エラー {counts.get('error', 0)}")
+    print(f"WG最安: 取得 {wg_counts.get('ok', 0)} / "
+          f"なし {wg_counts.get('none', 0)} / "
+          f"エラー（既存保持） {wg_counts.get('error', 0)}")
     no_types = sum(1 for c in cards if "types" not in c)
     if no_types:
         print(f"タイプ・色情報を付与できなかったカード: {no_types} 件"
