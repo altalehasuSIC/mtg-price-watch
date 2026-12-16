@@ -1,6 +1,6 @@
 {
  "list_name": "コマンダー新録/定番系",
- "updated_at": "2026-12-16T01:30:53+09:00",
+ "updated_at": "2026-12-16T19:14:49+09:00",
  "source": "初期データ: 本体監視サイト (2026-12-02 7:50 JST 取得分)",
  "cards": [
   {
@@ -12,7 +12,7 @@
     "price": 800,
     "product_id": "193078",
     "printing": "(079)■ボーダーレス■《英雄的介入/Heroic Intervention》[MAR] 緑R",
-    "stock": 308,
+    "stock": 280,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/193078?lang=JP"
    },
@@ -83,11 +83,11 @@
     "G"
    ],
    "wg": {
-    "price": 530,
-    "shop": "シングルスター",
-    "set": "TRC",
+    "price": 580,
+    "shop": "BLACK FROG",
+    "set": "AER",
     "lang": "JPN",
-    "condition": "",
+    "condition": "VG",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -141,7 +141,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 530
+     "price": 580
     }
    ],
    "lists": [
@@ -373,11 +373,11 @@
     "G"
    ],
    "wg": {
-    "price": 840,
-    "shop": "MTG専門店BellSearch",
-    "set": "M12",
+    "price": 960,
+    "shop": "晴れる屋",
+    "set": "RAV",
     "lang": "JPN",
-    "condition": "VG",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -431,7 +431,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 840
+     "price": 960
     }
    ],
    "lists": [
@@ -734,7 +734,7 @@
     "price": 1500,
     "product_id": "135451",
     "printing": "(037)《土地税/Land Tax》[CMM] 白R",
-    "stock": 16,
+    "stock": 8,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/135451?lang=JP"
    },
@@ -1173,7 +1173,7 @@
     "price": 800,
     "product_id": "34083",
     "printing": "(154)《カロニアのハイドラ/Kalonian Hydra》[C16] 緑R",
-    "stock": 40,
+    "stock": 20,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/34083?lang=JP"
    },
@@ -1319,7 +1319,7 @@
     "price": 3000,
     "product_id": "24578",
     "printing": "《踏査/Exploration》[CNS] 緑R",
-    "stock": 42,
+    "stock": 35,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/24578?lang=JP"
    },
@@ -1390,7 +1390,7 @@
     "G"
    ],
    "wg": {
-    "price": 1450,
+    "price": 1550,
     "shop": "シングルスター",
     "set": "TRC",
     "lang": "JPN",
@@ -1448,7 +1448,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1450
+     "price": 1550
     }
    ],
    "lists": [
@@ -1609,7 +1609,7 @@
     "price": 1500,
     "product_id": "18811",
     "printing": "《殺し/Snuff Out》[MMQ] 黒C",
-    "stock": 126,
+    "stock": 36,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/18811?lang=JP"
    },
@@ -1680,11 +1680,11 @@
     "B"
    ],
    "wg": {
-    "price": 700,
-    "shop": "カードショップ抜忍",
+    "price": 690,
+    "shop": "トレトク",
     "set": "MMQ",
-    "lang": "ENG",
-    "condition": "GD",
+    "lang": "JPN",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -1738,7 +1738,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 700
+     "price": 690
     }
    ],
    "lists": [
@@ -1865,15 +1865,15 @@
   {
    "name_jp": "バジリスクの首輪",
    "name_en": "Basilisk Collar",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/198356_jp.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/AFC/JP/0199.jpg",
    "status": "priced",
    "current": {
-    "price": 900,
-    "product_id": "58149",
-    "printing": "(122)《バジリスクの首輪/Basilisk Collar》[WWK] 茶R",
-    "stock": 102,
+    "price": 780,
+    "product_id": "101146",
+    "printing": "(199)《バジリスクの首輪/Basilisk Collar》[AFC] 茶R",
+    "stock": 312,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/58149?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/101146?lang=JP"
    },
    "prev_price": 900,
    "first_price": 900,
@@ -1932,7 +1932,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 900
+     "price": 780
     }
    ],
    "types": [
@@ -1940,11 +1940,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 680,
-    "shop": "ゲームショップとど",
+    "price": 630,
+    "shop": "晴れる屋",
     "set": "WWK",
     "lang": "JPN",
-    "condition": "EX",
+    "condition": "VG",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -1998,7 +1998,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 680
+     "price": 630
     }
    ],
    "lists": [
@@ -2015,7 +2015,7 @@
     "price": 1500,
     "product_id": "118945",
     "printing": "(202)《生ける屍/Living Death》[40K] 黒R",
-    "stock": 90,
+    "stock": 60,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/118945?lang=JP"
    },
@@ -2161,7 +2161,7 @@
     "price": 1600,
     "product_id": "177814",
     "printing": "(282)《再活性/Reanimate》[FIC] 黒R",
-    "stock": 280,
+    "stock": 200,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/177814?lang=JP"
    },
@@ -2232,11 +2232,11 @@
     "B"
    ],
    "wg": {
-    "price": 944,
-    "shop": "カードショップSerra",
-    "set": "",
-    "lang": "ENG",
-    "condition": "EX",
+    "price": 1440,
+    "shop": "GOODGAME",
+    "set": "OTP",
+    "lang": "JPN",
+    "condition": "NM",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -2290,7 +2290,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 944
+     "price": 1440
     }
    ],
    "lists": [
@@ -2742,7 +2742,7 @@
     "price": 2500,
     "product_id": "62697",
     "printing": "(065)《白鳥の歌/Swan Song》[THS] 青R",
-    "stock": 90,
+    "stock": 40,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/62697?lang=JP"
    },
@@ -2944,11 +2944,11 @@
     "B"
    ],
    "wg": {
-    "price": 350,
-    "shop": "CARDSHOP黒枠",
-    "set": "",
+    "price": 300,
+    "shop": "ENNDAL GAMES",
+    "set": "THS",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -3002,7 +3002,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 350
+     "price": 300
     }
    ],
    "lists": [
@@ -3593,7 +3593,7 @@
     "price": 1000,
     "product_id": "34099",
     "printing": "(170)《発見の誘惑/Tempt with Discovery》[C16] 緑R",
-    "stock": 60,
+    "stock": 48,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/34099?lang=JP"
    },
@@ -3733,15 +3733,15 @@
   {
    "name_jp": "蜘蛛の襲来",
    "name_en": "Arachnogenesis",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMM/arachnogenesis_jp_181ace350d.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMM/arachnogenesis_jp_989087843d.jpg",
    "status": "priced",
    "current": {
-    "price": 300,
-    "product_id": "136834",
-    "printing": "(647)■ボーダーレス■《蜘蛛の襲来/Arachnogenesis》[CMM-BF] 緑R",
-    "stock": 90,
+    "price": 280,
+    "product_id": "135686",
+    "printing": "(272)《蜘蛛の襲来/Arachnogenesis》[CMM] 緑R",
+    "stock": 492,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/136834?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/135686?lang=JP"
    },
    "prev_price": 400,
    "first_price": 500,
@@ -3800,7 +3800,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 300
+     "price": 280
     }
    ],
    "types": [
@@ -4225,10 +4225,10 @@
     "G"
    ],
    "wg": {
-    "price": 800,
+    "price": 1000,
     "shop": "ドラゴンスター",
-    "set": "ECC",
-    "lang": "JPN",
+    "set": "CN2",
+    "lang": "ENG",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -4283,7 +4283,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 800
+     "price": 1000
     }
    ],
    "lists": [
@@ -4294,15 +4294,15 @@
   {
    "name_jp": "豪勢な大通り",
    "name_en": "Bountiful Promenade",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_FWneXoav2E.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/CLB/jp/bountiful_promenade_jp_jvxublpqzq.jpg",
    "status": "priced",
    "current": {
-    "price": 1200,
-    "product_id": "193385",
-    "printing": "(226)《豪勢な大通り/Bountiful Promenade》[MSC] 土地R",
-    "stock": 12,
+    "price": 1580,
+    "product_id": "113512",
+    "printing": "【Foil】(348)《豪勢な大通り/Bountiful Promenade》[CLB] 土地R",
+    "stock": 552,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193385?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/113512?lang=JP"
    },
    "prev_price": 1200,
    "first_price": 1000,
@@ -4361,7 +4361,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1200
+     "price": 1580
     }
    ],
    "types": [
@@ -4447,7 +4447,7 @@
     "price": 1800,
     "product_id": "26367",
     "printing": "《特別観覧室/Luxury Suite》[BBD] 土地R",
-    "stock": 168,
+    "stock": 264,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/26367?lang=JP"
    },
@@ -4594,7 +4594,7 @@
     "price": 2500,
     "product_id": "112909",
     "printing": "(357)《変遷の泉/Morphic Pool》[CLB] 土地R",
-    "stock": 200,
+    "stock": 160,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/112909?lang=JP"
    },
@@ -4741,7 +4741,7 @@
     "price": 2500,
     "product_id": "200729",
     "printing": "(555)《雲海/Sea of Clouds》[TRC] 土地R",
-    "stock": 80,
+    "stock": 60,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/200729?lang=JP"
    },
@@ -4813,10 +4813,10 @@
     "W"
    ],
    "wg": {
-    "price": 1450,
+    "price": 1550,
     "shop": "シングルスター",
     "set": "TRC",
-    "lang": "ENG",
+    "lang": "JPN",
     "condition": "",
     "date": "2026-12-16"
    },
@@ -4871,7 +4871,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1450
+     "price": 1550
     }
    ],
    "lists": [
@@ -4888,7 +4888,7 @@
     "price": 1000,
     "product_id": "73349",
     "printing": "(241)《ヘリオッドの高潔の聖堂/Hall of Heliod's Generosity》[MH1] 土地R",
-    "stock": 32,
+    "stock": 24,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/73349?lang=JP"
    },
@@ -5034,7 +5034,7 @@
     "price": 1000,
     "product_id": "137000",
     "printing": "【Foil】(650)■ボーダーレス■《オーランの凍り牙/Ohran Frostfang》[CMM-BF] 緑R",
-    "stock": 24,
+    "stock": 16,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/137000?lang=JP"
    },
@@ -5174,15 +5174,15 @@
   {
    "name_jp": "忘却の偶像",
    "name_en": "Idol of Oblivion",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMM/idol_of_oblivion_jp_f1c67806e7.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/C21/JP/0246.jpg",
    "status": "priced",
    "current": {
     "price": 700,
-    "product_id": "135806",
-    "printing": "(392)《忘却の偶像/Idol of Oblivion》[CMM] 茶R",
-    "stock": 12,
+    "product_id": "97129",
+    "printing": "(246)《忘却の偶像/Idol of Oblivion》[C21] 茶R",
+    "stock": 60,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/135806?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/97129?lang=JP"
    },
    "prev_price": 700,
    "first_price": 700,
@@ -5750,7 +5750,7 @@
     "price": 2000,
     "product_id": "83055",
     "printing": "(026)《完璧な策略/Flawless Maneuver》[C20] 白R",
-    "stock": 96,
+    "stock": 8,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/83055?lang=JP"
    },
@@ -5896,7 +5896,7 @@
     "price": 1200,
     "product_id": "89382",
     "printing": "(179)《野生の魂、アシャヤ/Ashaya, Soul of the Wild》[ZNR] 緑R",
-    "stock": 24,
+    "stock": 12,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/89382?lang=JP"
    },
@@ -5959,11 +5959,11 @@
     "G"
    ],
    "wg": {
-    "price": 1100,
-    "shop": "トレトク",
+    "price": 1080,
+    "shop": "晴れる屋",
     "set": "ZNR",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -6017,7 +6017,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1100
+     "price": 1080
     }
    ],
    "lists": [
@@ -6028,15 +6028,15 @@
   {
    "name_jp": "硬鎧の大群",
    "name_en": "Scute Swarm",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/ZNR/jp/0203.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TRK/jp_03bliZPFzm.webp",
    "status": "priced",
    "current": {
-    "price": 500,
-    "product_id": "89406",
-    "printing": "(203)《硬鎧の大群/Scute Swarm》[ZNR] 緑R",
-    "stock": 196,
+    "price": 480,
+    "product_id": "200481",
+    "printing": "(307)■拡張アート■《硬鎧の大群/Scute Swarm》[TRC] 緑R",
+    "stock": 1232,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/89406?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/200481?lang=JP"
    },
    "prev_price": 500,
    "first_price": 300,
@@ -6095,7 +6095,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 500
+     "price": 480
     }
    ],
    "types": [
@@ -6174,15 +6174,15 @@
   {
    "name_jp": "アクローマの意志",
    "name_en": "Akroma's Will",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMR/JP/0003.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/LCC/JP/jp_a8d424202a.jpg",
    "status": "priced",
    "current": {
     "price": 2000,
-    "product_id": "91313",
-    "printing": "【Foil】(003)《アクローマの意志/Akroma's Will》[CMR] 白R",
-    "stock": 6,
+    "product_id": "148613",
+    "printing": "(125)《アクローマの意志/Akroma's Will》[LCC] 白R",
+    "stock": 36,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/91313?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/148613?lang=JP"
    },
    "prev_price": 2000,
    "first_price": 2000,
@@ -6535,11 +6535,11 @@
     "G"
    ],
    "wg": {
-    "price": 1190,
-    "shop": "MTG専門店BellSearch",
+    "price": 1400,
+    "shop": "BIGWEB",
     "set": "M3C",
     "lang": "ENG",
-    "condition": "EX",
+    "condition": "NM",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -6593,7 +6593,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1190
+     "price": 1400
     }
    ],
    "lists": [
@@ -6610,7 +6610,7 @@
     "price": 1200,
     "product_id": "91303",
     "printing": "(354)《回復の温泉/Rejuvenating Springs》[CMR] 土地R",
-    "stock": 360,
+    "stock": 348,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/91303?lang=JP"
    },
@@ -6751,15 +6751,15 @@
   {
    "name_jp": "観客席",
    "name_en": "Spectator Seating",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_z0JVtQidyf.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_cHNW1gD4DV.webp",
    "status": "priced",
    "current": {
-    "price": 1000,
-    "product_id": "193427",
-    "printing": "(268)《観客席/Spectator Seating》[MSC] 土地R",
-    "stock": 12,
+    "price": 1200,
+    "product_id": "193652",
+    "printing": "(495)■拡張アート■《観客席/Spectator Seating》[MSC] 土地R",
+    "stock": 36,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193427?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193652?lang=JP"
    },
    "prev_price": 1000,
    "first_price": 1000,
@@ -6818,7 +6818,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1000
+     "price": 1200
     }
    ],
    "types": [
@@ -6898,15 +6898,15 @@
   {
    "name_jp": "訓練施設",
    "name_en": "Training Center",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMM/training_center_jp_ffbcc0db8f.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/CMR/JP/0358.jpg",
    "status": "priced",
    "current": {
-    "price": 2000,
-    "product_id": "135848",
-    "printing": "(434)《訓練施設/Training Center》[CMM] 土地R",
-    "stock": 80,
+    "price": 2500,
+    "product_id": "91307",
+    "printing": "(358)《訓練施設/Training Center》[CMR] 土地R",
+    "stock": 160,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/135848?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/91307?lang=JP"
    },
    "prev_price": 1500,
    "first_price": 1800,
@@ -6965,7 +6965,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 2000
+     "price": 2500
     }
    ],
    "types": [
@@ -7051,7 +7051,7 @@
     "price": 2200,
     "product_id": "200590",
     "printing": "(416)■拡張アート■《勝者の大霊堂/Vault of Champions》[TRC] 土地R",
-    "stock": 140,
+    "stock": 120,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/200590?lang=JP"
    },
@@ -7123,7 +7123,7 @@
     "W"
    ],
    "wg": {
-    "price": 1100,
+    "price": 1130,
     "shop": "シングルスター",
     "set": "TRC",
     "lang": "JPN",
@@ -7181,7 +7181,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1100
+     "price": 1130
     }
    ],
    "lists": [
@@ -7198,7 +7198,7 @@
     "price": 900,
     "product_id": "155379",
     "printing": "【Foil】(1068)■ボーダーレス■《作戦室/War Room》(発売記念)[PIP-P] 土地",
-    "stock": 360,
+    "stock": 352,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/155379?lang=JP"
    },
@@ -7508,10 +7508,10 @@
     "U"
    ],
    "wg": {
-    "price": 1800,
+    "price": 2701,
     "shop": "MINT MALL",
-    "set": "",
-    "lang": "ENG",
+    "set": "DSC",
+    "lang": "JPN",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -7566,7 +7566,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1800
+     "price": 2701
     }
    ],
    "lists": [
@@ -8419,15 +8419,15 @@
   {
    "name_jp": "魔女の診療所",
    "name_en": "Witch's Clinic",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/DSK/JP/jp_61ac46ff76.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/C21/JP/0081.jpg",
    "status": "priced",
    "current": {
     "price": 2000,
-    "product_id": "167636",
-    "printing": "(325)《魔女の診療所/Witch's Clinic》[DSC] 土地R",
-    "stock": 12,
+    "product_id": "96964",
+    "printing": "(081)《魔女の診療所/Witch's Clinic》[C21] 土地R",
+    "stock": 36,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/167636?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/96964?lang=JP"
    },
    "prev_price": 2000,
    "first_price": 2000,
@@ -8569,7 +8569,7 @@
     "price": 1200,
     "product_id": "98671",
     "printing": "(342)■スケッチ■《残虐の執政官/Archon of Cruelty》[MH2-BF] 黒R",
-    "stock": 96,
+    "stock": 80,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/98671?lang=JP"
    },
@@ -8709,15 +8709,15 @@
   {
    "name_jp": "調和の神童",
    "name_en": "Harmonic Prodigy",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MH2/JP/0352.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MH2/JP/00132.jpg",
    "status": "priced",
    "current": {
-    "price": 480,
-    "product_id": "98681",
-    "printing": "(352)■スケッチ■《調和の神童/Harmonic Prodigy》[MH2-BF] 赤R",
-    "stock": 80,
+    "price": 600,
+    "product_id": "98148",
+    "printing": "(132)《調和の神童/Harmonic Prodigy》[MH2] 赤R",
+    "stock": 1800,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/98681?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/98148?lang=JP"
    },
    "prev_price": 480,
    "first_price": 600,
@@ -8776,7 +8776,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 480
+     "price": 600
     }
    ],
    "types": [
@@ -9006,7 +9006,7 @@
     "price": 1800,
     "product_id": "98277",
     "printing": "(261)《成長の揺り篭、ヤヴィマヤ/Yavimaya, Cradle of Growth》[MH2] 土地R",
-    "stock": 440,
+    "stock": 424,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/98277?lang=JP"
    },
@@ -9075,11 +9075,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 1620,
-    "shop": "GOODGAME",
+    "price": 1440,
+    "shop": "晴れる屋",
     "set": "MH2",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -9133,7 +9133,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1620
+     "price": 1440
     }
    ],
    "lists": [
@@ -9144,15 +9144,15 @@
   {
    "name_jp": "宝物庫",
    "name_en": "Treasure Vault",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/AFR/JP/0358.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/AFR/JP/0261.jpg",
    "status": "priced",
    "current": {
-    "price": 380,
-    "product_id": "100279",
-    "printing": "(358)■ショーケース■《宝物庫/Treasure Vault》[AFR-BF] 土地R",
-    "stock": 200,
+    "price": 500,
+    "product_id": "100637",
+    "printing": "【Foil】(261)《宝物庫/Treasure Vault》[AFR] 土地R",
+    "stock": 120,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/100279?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/100637?lang=JP"
    },
    "prev_price": 380,
    "first_price": 500,
@@ -9211,7 +9211,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 380
+     "price": 500
     }
    ],
    "types": [
@@ -9442,7 +9442,7 @@
     "price": 800,
     "product_id": "110774",
     "printing": "(116)《顔壊しのプロ/Professional Face-Breaker》[SNC] 赤R",
-    "stock": 2016,
+    "stock": 1848,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/110774?lang=JP"
    },
@@ -9513,7 +9513,7 @@
     "R"
    ],
    "wg": {
-    "price": 330,
+    "price": 350,
     "shop": "シングルスター",
     "set": "TRC",
     "lang": "JPN",
@@ -9571,7 +9571,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 330
+     "price": 350
     }
    ],
    "lists": [
@@ -9734,7 +9734,7 @@
     "price": 300,
     "product_id": "198072",
     "printing": "(026)《盛大なるクレッシェンド/Grand Crescendo》[FRC] 白R",
-    "stock": 560,
+    "stock": 550,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/198072?lang=JP"
    },
@@ -9880,7 +9880,7 @@
     "price": 2000,
     "product_id": "158361",
     "printing": "(177)《降り注ぐ富/Rain of Riches》[OTC] 赤R",
-    "stock": 48,
+    "stock": 42,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/158361?lang=JP"
    },
@@ -9951,11 +9951,11 @@
     "R"
    ],
    "wg": {
-    "price": 1900,
-    "shop": "カードショップ抜忍",
-    "set": "OTC",
+    "price": 1600,
+    "shop": "晴れる屋",
+    "set": "NCC",
     "lang": "ENG",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -10009,7 +10009,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1900
+     "price": 1600
     }
    ],
    "lists": [
@@ -10310,15 +10310,15 @@
   {
    "name_jp": "英雄の公有地",
    "name_en": "Plaza of Heroes",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_bFd0XThHQg.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/DMU/jp/plaza_of_heroes_jp_g0ooa8kp7b.jpg",
    "status": "priced",
    "current": {
-    "price": 800,
-    "product_id": "193414",
-    "printing": "(255)《英雄の公有地/Plaza of Heroes》[MSC] 土地R",
-    "stock": 24,
+    "price": 900,
+    "product_id": "117686",
+    "printing": "【Foil】(252)《英雄の公有地/Plaza of Heroes》[DMU] 土地R",
+    "stock": 72,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193414?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/117686?lang=JP"
    },
    "prev_price": 800,
    "first_price": 700,
@@ -10377,7 +10377,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 800
+     "price": 900
     }
    ],
    "types": [
@@ -10460,7 +10460,7 @@
     "price": 3500,
     "product_id": "160806",
     "printing": "(217)《肉裂きの大包丁/The Reaver Cleaver》[M3C] 赤R",
-    "stock": 12,
+    "stock": 6,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/160806?lang=JP"
    },
@@ -10718,15 +10718,15 @@
   {
    "name_jp": "トカシアの歓待",
    "name_en": "Tocasia's Welcome",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/PW_Stamp/022BRO/en_0030.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/BRO/jp/tocasias_welcome_jp_k78ef9ygul.jpg",
    "status": "priced",
    "current": {
-    "price": 300,
-    "product_id": "143931",
-    "printing": "【Foil】(030)■プロモスタンプ付■《トカシアの歓待/Tocasia's Welcome》[Pスタンプ_BRO] 白R",
-    "stock": 24,
+    "price": 500,
+    "product_id": "121488",
+    "printing": "(030)《トカシアの歓待/Tocasia's Welcome》[BRO] 白R",
+    "stock": 480,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/143931?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/121488?lang=JP"
    },
    "prev_price": 300,
    "first_price": 400,
@@ -10785,7 +10785,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 300
+     "price": 500
     }
    ],
    "types": [
@@ -11008,7 +11008,7 @@
     "price": 800,
     "product_id": "187460",
     "printing": "(088)《裏切りの棘、ヴラスカ/Vraska, Betrayal's Sting》[ECC] 黒R",
-    "stock": 24,
+    "stock": 12,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/187460?lang=JP"
    },
@@ -11079,10 +11079,10 @@
     "B"
    ],
    "wg": {
-    "price": 300,
-    "shop": "ドラゴンスター",
-    "set": "ECC",
-    "lang": "JPN",
+    "price": 400,
+    "shop": "カードショップSerra",
+    "set": "ONE",
+    "lang": "",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -11137,7 +11137,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 300
+     "price": 400
     }
    ],
    "lists": [
@@ -11369,9 +11369,9 @@
     "W"
    ],
    "wg": {
-    "price": 400,
-    "shop": "MINT MALL",
-    "set": "MSC",
+    "price": 590,
+    "shop": "カードラッシュ",
+    "set": "FIC",
     "lang": "JPN",
     "condition": "NM",
     "date": "2026-12-16"
@@ -11427,7 +11427,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 400
+     "price": 590
     }
    ],
    "lists": [
@@ -11438,15 +11438,15 @@
   {
    "name_jp": "フェアリーの黒幕",
    "name_en": "Faerie Mastermind",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/PW_Stamp/024MOM/en_0058.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MOM/JP/faerie_mastermind_jp_c0890b746e.jpg",
    "status": "priced",
    "current": {
-    "price": 2000,
-    "product_id": "142622",
-    "printing": "(058)■プロモスタンプ付■《フェアリーの黒幕/Faerie Mastermind》[Pスタンプ_MOM] 青R",
-    "stock": 48,
+    "price": 2200,
+    "product_id": "130156",
+    "printing": "(058)《フェアリーの黒幕/Faerie Mastermind》[MOM] 青R",
+    "stock": 216,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/142622?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/130156?lang=JP"
    },
    "prev_price": 2000,
    "first_price": 1800,
@@ -11505,7 +11505,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 2000
+     "price": 2200
     }
    ],
    "types": [
@@ -11584,15 +11584,15 @@
   {
    "name_jp": "打ち砕かれた尖塔、オゾリス",
    "name_en": "Ozolith, the Shattered Spire",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/PW_Stamp/024MOM/en_0198.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MOM/JP/ozolith_the_shattered_spire_jp_17b208e451.jpg",
    "status": "priced",
    "current": {
-    "price": 600,
-    "product_id": "142643",
-    "printing": "(198)■プロモスタンプ付■《打ち砕かれた尖塔、オゾリス/Ozolith, the Shattered Spire》[Pスタンプ_MOM] 緑R",
-    "stock": 216,
+    "price": 480,
+    "product_id": "130296",
+    "printing": "(198)《打ち砕かれた尖塔、オゾリス/Ozolith, the Shattered Spire》[MOM] 緑R",
+    "stock": 1920,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/142643?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/130296?lang=JP"
    },
    "prev_price": 600,
    "first_price": 480,
@@ -11651,7 +11651,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 600
+     "price": 480
     }
    ],
    "types": [
@@ -11736,7 +11736,7 @@
     "price": 3000,
     "product_id": "131317",
     "printing": "(132)■拡張アート■《ニッサの欲動、苦茨/Bitterthorn, Nissa's Animus》[MOC] 茶R",
-    "stock": 544,
+    "stock": 136,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/131317?lang=JP"
    },
@@ -12082,7 +12082,7 @@
     "price": 900,
     "product_id": "191117",
     "printing": "(110)《月揺らしの騎兵隊/Moonshaker Cavalry》[SOC] 白R",
-    "stock": 192,
+    "stock": 64,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/191117?lang=JP"
    },
@@ -12299,11 +12299,11 @@
     "U"
    ],
    "wg": {
-    "price": 540,
-    "shop": "MTG専門店BellSearch",
+    "price": 480,
+    "shop": "まんぞく屋",
     "set": "MSC",
-    "lang": "ENG",
-    "condition": "NM",
+    "lang": "JPN",
+    "condition": "",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -12357,7 +12357,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 540
+     "price": 480
     }
    ],
    "lists": [
@@ -12374,7 +12374,7 @@
     "price": 1800,
     "product_id": "147829",
     "printing": "(249)《内なる太陽、チミル/Chimil, the Inner Sun》[LCI] 茶R",
-    "stock": 140,
+    "stock": 112,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/147829?lang=JP"
    },
@@ -13479,7 +13479,7 @@
    ],
    "colors": [],
    "wg": {
-    "price": 1599,
+    "price": 1699,
     "shop": "ENNDAL GAMES",
     "set": "M3C",
     "lang": "ENG",
@@ -13537,7 +13537,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1599
+     "price": 1699
     }
    ],
    "lists": [
@@ -13640,11 +13640,11 @@
     "R"
    ],
    "wg": {
-    "price": 500,
-    "shop": "ドラゴンスター",
+    "price": 580,
+    "shop": "BLACK FROG",
     "set": "BLC",
     "lang": "ENG",
-    "condition": "NM",
+    "condition": "",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -13698,7 +13698,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 500
+     "price": 580
     }
    ],
    "lists": [
@@ -13810,7 +13810,7 @@
     "price": 7000,
     "product_id": "163790",
     "printing": "【Foil】(003)■ボーダーレス■《バンブルフラワー夫人/Ms. Bumbleflower》[BLC] 金R",
-    "stock": 972,
+    "stock": 1944,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/163790?lang=JP"
    },
@@ -14221,10 +14221,10 @@
     "W"
    ],
    "wg": {
-    "price": 1199,
-    "shop": "ENNDAL GAMES",
+    "price": 1200,
+    "shop": "カードショップ抜忍",
     "set": "BLC",
-    "lang": "JPN",
+    "lang": "ENG",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -14279,7 +14279,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1199
+     "price": 1200
     }
    ],
    "lists": [
@@ -15185,7 +15185,7 @@
     "price": 1500,
     "product_id": "163496",
     "printing": "(066)■拡張アート■《リスの小走り/Scurry of Squirrels》[BLC] 緑R",
-    "stock": 96,
+    "stock": 36,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/163496?lang=JP"
    },
@@ -15783,11 +15783,11 @@
     "B"
    ],
    "wg": {
-    "price": 850,
-    "shop": "BLACK FROG",
+    "price": 800,
+    "shop": "晴れる屋",
     "set": "DSC",
     "lang": "JPN",
-    "condition": "",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -15841,7 +15841,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 850
+     "price": 800
     }
    ],
    "lists": [
@@ -17652,7 +17652,7 @@
     "price": 1200,
     "product_id": "176226",
     "printing": "(057)■拡張アート■《マルドゥの意志/Will of the Mardu》[TDC] 白R",
-    "stock": 24,
+    "stock": 18,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/176226?lang=JP"
    },
@@ -18183,7 +18183,7 @@
    "name_jp": "黄金狂いの三頭龍",
    "name_en": "Goldlust Triad",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/TDM/jp_4fa62f2b90.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 1800,
     "product_id": "176203",
@@ -19014,7 +19014,7 @@
     "price": 2500,
     "product_id": "177562",
     "printing": "(030)《タタル・タル/Tataru Taru》[FIC] 白R",
-    "stock": 612,
+    "stock": 576,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/177562?lang=JP"
    },
@@ -19160,7 +19160,7 @@
     "price": 600,
     "product_id": "177588",
     "printing": "(056)《ものまね士、ゴゴ/Gogo, Mysterious Mime》[FIC] 赤R",
-    "stock": 372,
+    "stock": 348,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/177588?lang=JP"
    },
@@ -19306,7 +19306,7 @@
     "price": 400,
     "product_id": "177590",
     "printing": "(058)《はないき/Snort》[FIC] 赤R",
-    "stock": 168,
+    "stock": 144,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/177590?lang=JP"
    },
@@ -19598,7 +19598,7 @@
     "price": 400,
     "product_id": "181340",
     "printing": "(025)■拡張アート■《巡回する治安維持機/Patrolling Peacemaker》[EOC] 白R",
-    "stock": 144,
+    "stock": 120,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/181340?lang=JP"
    },
@@ -19875,7 +19875,7 @@
     "price": 1200,
     "product_id": "181342",
     "printing": "(027)■拡張アート■《ウスロスの調査船/Uthros Research Craft》[EOC] 青R",
-    "stock": 12,
+    "stock": 6,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/181342?lang=JP"
    },
@@ -20363,7 +20363,7 @@
     "price": 1800,
     "product_id": "187411",
     "printing": "(039)■拡張アート■《バネ葉のパレード/Springleaf Parade》[ECC] 緑R",
-    "stock": 306,
+    "stock": 288,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/187411?lang=JP"
    },
@@ -20434,11 +20434,11 @@
     "G"
    ],
    "wg": {
-    "price": 1700,
-    "shop": "スプーキードラゴン",
+    "price": 1780,
+    "shop": "ゲームショップとど",
     "set": "ECC",
     "lang": "ENG",
-    "condition": "NM",
+    "condition": "",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -20492,7 +20492,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1700
+     "price": 1780
     }
    ],
    "lists": [
@@ -21430,15 +21430,15 @@
   {
    "name_jp": "リード評議会",
    "name_en": "Council of Reeds",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_OjnLYV4pZU.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_cb53p5IMPf.webp",
    "status": "priced",
    "current": {
-    "price": 580,
-    "product_id": "193486",
-    "printing": "(327)■拡張アート■《リード評議会/Council of Reeds》[MSC] 青R",
-    "stock": 1224,
+    "price": 700,
+    "product_id": "193187",
+    "printing": "(028)《リード評議会/Council of Reeds》[MSC] 青R",
+    "stock": 324,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193486?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193187?lang=JP"
    },
    "prev_price": 580,
    "first_price": 700,
@@ -21497,7 +21497,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 580
+     "price": 700
     }
    ],
    "types": [
@@ -21576,15 +21576,15 @@
   {
    "name_jp": "ロキの杖",
    "name_en": "Loki's Scepter",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_NK4x7AriKH.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_fpZkjTGfUu.webp",
    "status": "priced",
    "current": {
-    "price": 900,
-    "product_id": "193215",
-    "printing": "(056)《ロキの杖/Loki's Scepter》[MSC] 赤R",
-    "stock": 6,
+    "price": 1200,
+    "product_id": "193524",
+    "printing": "(367)■拡張アート■《ロキの杖/Loki's Scepter》[MSC] 赤R",
+    "stock": 120,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193215?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193524?lang=JP"
    },
    "prev_price": 900,
    "first_price": 900,
@@ -21643,7 +21643,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 900
+     "price": 1200
     }
    ],
    "types": [
@@ -21728,7 +21728,7 @@
     "price": 1200,
     "product_id": "193552",
     "printing": "(395)■拡張アート■《敏捷なるアベンジャーズ、ブラック・ウィドウ/Black Widow, Agile Avenger》[MSC] 金R",
-    "stock": 1728,
+    "stock": 1296,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/193552?lang=JP"
    },
@@ -21875,7 +21875,7 @@
     "price": 1800,
     "product_id": "198138",
     "printing": "(092)■拡張アート■《恐怖の天使、アヴァシン/Avacyn, Angel of Horror》[FRC] 黒R",
-    "stock": 180,
+    "stock": 170,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/198138?lang=JP"
    },
@@ -22093,8 +22093,8 @@
     "R"
    ],
    "wg": {
-    "price": 450,
-    "shop": "カードショップ抜忍",
+    "price": 444,
+    "shop": "ドラゴンスター",
     "set": "FRC",
     "lang": "ENG",
     "condition": "NM",
@@ -22151,7 +22151,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 450
+     "price": 444
     }
    ],
    "lists": [
@@ -22830,7 +22830,7 @@
     "price": 800,
     "product_id": "58398",
     "printing": "(059)《秘滝の軍使/Herald of Secret Streams》[XLN] 青R",
-    "stock": 2268,
+    "stock": 2184,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/58398?lang=JP"
    },
@@ -22976,7 +22976,7 @@
     "price": 2000,
     "product_id": "6211",
     "printing": "《真鍮の都/City of Brass》[5ED] 土地R",
-    "stock": 30,
+    "stock": 18,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/6211?lang=JP"
    },
@@ -23114,15 +23114,15 @@
   {
    "name_jp": "極上の血",
    "name_en": "Exquisite Blood",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/240134_jp.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/LCC/JP/jp_3fa476eabd.jpg",
    "status": "priced",
    "current": {
     "price": 5000,
-    "product_id": "24744",
-    "printing": "(102)《極上の血/Exquisite Blood》[AVR] 黒R",
-    "stock": 24,
+    "product_id": "148683",
+    "printing": "(195)《極上の血/Exquisite Blood》[LCC] 黒R",
+    "stock": 56,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/24744?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/148683?lang=JP"
    },
    "prev_price": 5000,
    "first_price": 5000,
@@ -23191,11 +23191,11 @@
     "B"
    ],
    "wg": {
-    "price": 4500,
-    "shop": "晴れる屋",
+    "price": 3500,
+    "shop": "BIGWEB",
     "set": "AVR",
     "lang": "JPN",
-    "condition": "EX",
+    "condition": "GD",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -23249,7 +23249,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 4500
+     "price": 3500
     }
    ],
    "lists": [
@@ -23480,15 +23480,15 @@
   {
    "name_jp": "悟りの教示者",
    "name_en": "Enlightened Tutor",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/6ED/JP/0019.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MIR/JP/Enlightened_Tutor.webp",
    "status": "priced",
    "current": {
     "price": 4000,
-    "product_id": "7502",
-    "printing": "《悟りの教示者/Enlightened Tutor》[6ED] 白U",
-    "stock": 12,
+    "product_id": "18301",
+    "printing": "《悟りの教示者/Enlightened Tutor》[MIR] 白U",
+    "stock": 60,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/7502?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/18301?lang=JP"
    },
    "prev_price": 4000,
    "first_price": 4000,
@@ -23629,10 +23629,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/6ED/JP/0269.webp",
    "status": "priced",
    "current": {
-    "price": 3000,
+    "price": 2780,
     "product_id": "7699",
     "printing": "《俗世の教示者/Worldly Tutor》[6ED] 緑U",
-    "stock": 120,
+    "stock": 456,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/7699?lang=JP"
    },
@@ -23693,7 +23693,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 3000
+     "price": 2780
     }
    ],
    "types": [
@@ -23775,12 +23775,12 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/TRK/jp_qCzHjWza1A.webp",
    "status": "priced",
    "current": {
-    "price": 1200,
-    "product_id": "199839",
-    "printing": "【Foil】(278)《血の墓所/Blood Crypt》[TRK] 土地R",
-    "stock": 64,
+    "price": 1400,
+    "product_id": "199363",
+    "printing": "(278)《血の墓所/Blood Crypt》[TRK] 土地R",
+    "stock": 1728,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/199839?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/199363?lang=JP"
    },
    "prev_price": 1200,
    "first_price": 1000,
@@ -23839,7 +23839,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1200
+     "price": 1400
     }
    ],
    "types": [
@@ -23925,7 +23925,7 @@
     "price": 900,
     "product_id": "199364",
     "printing": "(279)《繁殖池/Breeding Pool》[TRK] 土地R",
-    "stock": 6016,
+    "stock": 5504,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199364?lang=JP"
    },
@@ -23997,11 +23997,11 @@
     "U"
    ],
    "wg": {
-    "price": 720,
-    "shop": "GOODGAME",
-    "set": "TRK",
+    "price": 630,
+    "shop": "晴れる屋",
+    "set": "GTC",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "VG",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -24055,7 +24055,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 720
+     "price": 630
     }
    ],
    "lists": [
@@ -24072,7 +24072,7 @@
     "price": 1200,
     "product_id": "199371",
     "printing": "(286)《神聖なる泉/Hallowed Fountain》[TRK] 土地R",
-    "stock": 3456,
+    "stock": 1728,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199371?lang=JP"
    },
@@ -24144,11 +24144,11 @@
     "W"
    ],
    "wg": {
-    "price": 850,
-    "shop": "BLACK FROG",
-    "set": "TRK",
+    "price": 900,
+    "shop": "GOODGAME",
+    "set": "RTR",
     "lang": "JPN",
-    "condition": "",
+    "condition": "NM",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -24202,7 +24202,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 850
+     "price": 900
     }
    ],
    "lists": [
@@ -24213,15 +24213,15 @@
   {
    "name_jp": "エレンドラ谷の大魔導師",
    "name_en": "Glen Elendra Archmage",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/WOE/WOC/JP/jp_520fba88d2.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/UMA/ja/glen_elendra_archmage.jpg",
    "status": "priced",
    "current": {
-    "price": 1000,
-    "product_id": "138699",
-    "printing": "(094)《エレンドラ谷の大魔導師/Glen Elendra Archmage》[WOC] 青R",
+    "price": 1200,
+    "product_id": "55893",
+    "printing": "《エレンドラ谷の大魔導師/Glen Elendra Archmage》[UMA] 青R",
     "stock": 16,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/138699?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/55893?lang=JP"
    },
    "prev_price": 1200,
    "first_price": 1200,
@@ -24280,7 +24280,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1000
+     "price": 1200
     }
    ],
    "types": [
@@ -24365,7 +24365,7 @@
     "price": 900,
     "product_id": "199846",
     "printing": "【Foil】(285)《神無き祭殿/Godless Shrine》[TRK] 土地R",
-    "stock": 704,
+    "stock": 640,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199846?lang=JP"
    },
@@ -24512,7 +24512,7 @@
     "price": 900,
     "product_id": "199856",
     "printing": "【Foil】(295)《聖なる鋳造所/Sacred Foundry》[TRK] 土地R",
-    "stock": 1024,
+    "stock": 896,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199856?lang=JP"
    },
@@ -24585,10 +24585,10 @@
    ],
    "wg": {
     "price": 700,
-    "shop": "カードショップ抜忍",
+    "shop": "晴れる屋",
     "set": "GRN",
     "lang": "JPN",
-    "condition": "EX",
+    "condition": "VG",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -24659,7 +24659,7 @@
     "price": 800,
     "product_id": "199860",
     "printing": "【Foil】(299)《踏み鳴らされる地/Stomping Ground》[TRK] 土地R",
-    "stock": 1536,
+    "stock": 1344,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199860?lang=JP"
    },
@@ -24804,11 +24804,11 @@
    "status": "priced",
    "current": {
     "price": 1000,
-    "product_id": "181131",
-    "printing": "【Foil】(261)《湿った墓/Watery Grave》[EOE] 土地R",
-    "stock": 64,
+    "product_id": "182309",
+    "printing": "【Foil】(261)■プロモスタンプ付■《湿った墓/Watery Grave》[EOE] 土地R",
+    "stock": 448,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/181131?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/182309?lang=JP"
    },
    "prev_price": 1000,
    "first_price": 1000,
@@ -24878,11 +24878,11 @@
     "U"
    ],
    "wg": {
-    "price": 790,
-    "shop": "ドラゴンスター",
-    "set": "EOE",
+    "price": 880,
+    "shop": "ゲームショップとど",
+    "set": "TRK",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -24936,7 +24936,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 790
+     "price": 880
     }
    ],
    "lists": [
@@ -24953,7 +24953,7 @@
     "price": 1400,
     "product_id": "199859",
     "printing": "【Foil】(298)《蒸気孔/Steam Vents》[TRK] 土地R",
-    "stock": 640,
+    "stock": 576,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199859?lang=JP"
    },
@@ -25025,10 +25025,10 @@
     "U"
    ],
    "wg": {
-    "price": 1130,
-    "shop": "シングルスター",
+    "price": 1180,
+    "shop": "ゲームショップとど",
     "set": "TRK",
-    "lang": "ENG",
+    "lang": "JPN",
     "condition": "",
     "date": "2026-12-16"
    },
@@ -25083,7 +25083,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1130
+     "price": 1180
     }
    ],
    "lists": [
@@ -25100,7 +25100,7 @@
     "price": 3500,
     "product_id": "185263",
     "printing": "(016)■ボーダーレス■《神秘的負荷/Mystic Remora》[TLE] 青R",
-    "stock": 70,
+    "stock": 42,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/185263?lang=JP"
    },
@@ -25172,10 +25172,10 @@
    ],
    "wg": {
     "price": 1500,
-    "shop": "カードショップすずのね",
+    "shop": "カードショップ抜忍",
     "set": "ICE",
     "lang": "ENG",
-    "condition": "",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -25246,7 +25246,7 @@
     "price": 4000,
     "product_id": "160053",
     "printing": "【Foil】(216)《血染めのぬかるみ/Bloodstained Mire》[MH3] 土地R",
-    "stock": 24,
+    "stock": 12,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/160053?lang=JP"
    },
@@ -25390,7 +25390,7 @@
     "price": 3000,
     "product_id": "12643",
     "printing": "(233)《溢れかえる岸辺/Flooded Strand》[KTK] 土地R",
-    "stock": 456,
+    "stock": 360,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/12643?lang=JP"
    },
@@ -25459,11 +25459,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 2400,
-    "shop": "スプーキードラゴン",
-    "set": "MH3",
-    "lang": "中(簡)",
-    "condition": "NM",
+    "price": 1800,
+    "shop": "カードショップ抜忍",
+    "set": "KTK",
+    "lang": "JPN",
+    "condition": "GD",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -25517,7 +25517,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 2400
+     "price": 1800
     }
    ],
    "lists": [
@@ -25534,7 +25534,7 @@
     "price": 3500,
     "product_id": "12717",
     "printing": "(239)《汚染された三角州/Polluted Delta》[KTK] 土地R",
-    "stock": 276,
+    "stock": 240,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/12717?lang=JP"
    },
@@ -25603,11 +25603,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 3000,
-    "shop": "BIGWEB",
-    "set": "KTK",
+    "price": 2620,
+    "shop": "カードショップSerra",
+    "set": "MH3",
     "lang": "JPN",
-    "condition": "GD",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -25661,7 +25661,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 3000
+     "price": 2620
     }
    ],
    "lists": [
@@ -25678,7 +25678,7 @@
     "price": 2500,
     "product_id": "12811",
     "printing": "(248)《吹きさらしの荒野/Windswept Heath》[KTK] 土地R",
-    "stock": 60,
+    "stock": 48,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/12811?lang=JP"
    },
@@ -25816,15 +25816,15 @@
   {
    "name_jp": "樹木茂る山麓",
    "name_en": "Wooded Foothills",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/386729_jp.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/ZNE/jp/0004.jpg",
    "status": "priced",
    "current": {
-    "price": 3000,
-    "product_id": "12815",
-    "printing": "(249)《樹木茂る山麓/Wooded Foothills》[KTK] 土地R",
-    "stock": 84,
+    "price": 5000,
+    "product_id": "89911",
+    "printing": "(004)《樹木茂る山麓/Wooded Foothills》[ZNE] 土地R",
+    "stock": 48,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/12815?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/89911?lang=JP"
    },
    "prev_price": 3000,
    "first_price": 2280,
@@ -25883,7 +25883,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 3000
+     "price": 5000
     }
    ],
    "types": [
@@ -25966,7 +25966,7 @@
     "price": 1200,
     "product_id": "16707",
     "printing": "(072)《幻影の像/Phantasmal Image》[M12] 青R",
-    "stock": 12,
+    "stock": 4,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/16707?lang=JP"
    },
@@ -26112,7 +26112,7 @@
     "price": 600,
     "product_id": "59218",
     "printing": "(196)《血の長の刃/Blade of the Bloodchief》[ZEN] 茶R",
-    "stock": 12,
+    "stock": 8,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/59218?lang=JP"
    },
@@ -26256,7 +26256,7 @@
     "price": 5000,
     "product_id": "98260",
     "printing": "(244)《乾燥台地/Arid Mesa》[MH2] 土地R",
-    "stock": 112,
+    "stock": 96,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/98260?lang=JP"
    },
@@ -26394,15 +26394,15 @@
   {
    "name_jp": "湿地の干潟",
    "name_en": "Marsh Flats",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MH2/JP/00248.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/MH2/JP/0437.jpg",
    "status": "priced",
    "current": {
     "price": 5000,
-    "product_id": "98264",
-    "printing": "(248)《湿地の干潟/Marsh Flats》[MH2] 土地R",
-    "stock": 16,
+    "product_id": "99045",
+    "printing": "【エッチング・Foil】(437)■旧枠■《湿地の干潟/Marsh Flats》[MH2-BF] 土地R",
+    "stock": 64,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/98264?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/99045?lang=JP"
    },
    "prev_price": 4500,
    "first_price": 4000,
@@ -27116,7 +27116,7 @@
     "price": 900,
     "product_id": "199374",
     "printing": "(289)《草むした墓/Overgrown Tomb》[TRK] 土地R",
-    "stock": 7296,
+    "stock": 6336,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/199374?lang=JP"
    },
@@ -27188,11 +27188,11 @@
     "G"
    ],
    "wg": {
-    "price": 735,
-    "shop": "カードショップSerra",
+    "price": 700,
+    "shop": "晴れる屋",
     "set": "RTR",
-    "lang": "ENG",
-    "condition": "EX",
+    "lang": "JPN",
+    "condition": "VG",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -27246,7 +27246,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 735
+     "price": 700
     }
    ],
    "lists": [
@@ -27257,15 +27257,15 @@
   {
    "name_jp": "寺院の庭",
    "name_en": "Temple Garden",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/253681_jp.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TRK/jp_pRnxPcuB0s.webp",
    "status": "priced",
    "current": {
-    "price": 780,
-    "product_id": "59874",
-    "printing": "(248)《寺院の庭/Temple Garden》[RTR] 土地R",
-    "stock": 1792,
+    "price": 800,
+    "product_id": "199386",
+    "printing": "(301)《寺院の庭/Temple Garden》[TRK] 土地R",
+    "stock": 7296,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/59874?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/199386?lang=JP"
    },
    "prev_price": 780,
    "first_price": 800,
@@ -27324,7 +27324,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 780
+     "price": 800
     }
    ],
    "types": [
@@ -27335,11 +27335,11 @@
     "W"
    ],
    "wg": {
-    "price": 680,
-    "shop": "カードショップサトPin",
-    "set": "TRK",
+    "price": 630,
+    "shop": "晴れる屋",
+    "set": "RTR",
     "lang": "JPN",
-    "condition": "",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -27393,7 +27393,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 680
+     "price": 630
     }
    ],
    "lists": [
@@ -27404,15 +27404,15 @@
   {
    "name_jp": "再拘束",
    "name_en": "Retether",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/PLC/jp/0013.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/WOE/WOC/JP/jp_4a5c4b02b4.jpg",
    "status": "priced",
    "current": {
-    "price": 1000,
-    "product_id": "51104",
-    "printing": "(013)《再拘束/Retether》[PLC] 白R",
-    "stock": 56,
+    "price": 880,
+    "product_id": "138677",
+    "printing": "(072)《再拘束/Retether》[WOC] 白R",
+    "stock": 336,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/51104?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/138677?lang=JP"
    },
    "prev_price": 1000,
    "first_price": 880,
@@ -27471,7 +27471,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1000
+     "price": 880
     }
    ],
    "types": [
@@ -28085,15 +28085,15 @@
   {
    "name_jp": "尖塔の庭",
    "name_en": "Spire Garden",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/CLB/jp/spire_garden_jp_n6lsksldnd.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/BBD/en/spire_garden.jpg",
    "status": "priced",
    "current": {
-    "price": 1000,
-    "product_id": "112913",
-    "printing": "(361)《尖塔の庭/Spire Garden》[CLB] 土地R",
-    "stock": 72,
+    "price": 1200,
+    "product_id": "26370",
+    "printing": "《尖塔の庭/Spire Garden》[BBD] 土地R",
+    "stock": 24,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/112913?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/26370?lang=JP"
    },
    "prev_price": 1000,
    "first_price": 1000,
@@ -28152,7 +28152,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1000
+     "price": 1200
     }
    ],
    "types": [
@@ -28238,7 +28238,7 @@
     "price": 1000,
     "product_id": "73318",
     "printing": "(238)《焦熱島嶼域/Fiery Islet》[MH1] 土地R",
-    "stock": 384,
+    "stock": 1296,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/73318?lang=JP"
    },
@@ -28895,7 +28895,7 @@
    "name_jp": "致命的なはしゃぎ回り",
    "name_en": "Deadly Rollick",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/CMM/deadly_rollick_jp_3d7c8997df.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 6000,
     "product_id": "136882",
@@ -29192,7 +29192,7 @@
     "price": 1200,
     "product_id": "83083",
     "printing": "(054)《溶鉄の残響/Molten Echoes》[C20] 赤R",
-    "stock": 84,
+    "stock": 72,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/83083?lang=JP"
    },
@@ -29263,9 +29263,9 @@
     "R"
    ],
    "wg": {
-    "price": 1200,
-    "shop": "ドラゴンスター",
-    "set": "C20",
+    "price": 1190,
+    "shop": "カードラッシュ",
+    "set": "",
     "lang": "JPN",
     "condition": "NM",
     "date": "2026-12-16"
@@ -29321,7 +29321,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1200
+     "price": 1190
     }
    ],
    "lists": [
@@ -29332,15 +29332,15 @@
   {
    "name_jp": "双晶の杖",
    "name_en": "Twinning Staff",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/NCC/jp/twinning_staff_jp_pshdb3xklc.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/C20/JP/00070.jpg",
    "status": "priced",
    "current": {
-    "price": 1780,
-    "product_id": "111991",
-    "printing": "(383)《双晶の杖/Twinning Staff》[NCC] 茶R",
-    "stock": 96,
+    "price": 2000,
+    "product_id": "83099",
+    "printing": "(070)《双晶の杖/Twinning Staff》[C20] 茶R",
+    "stock": 84,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/111991?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/83099?lang=JP"
    },
    "prev_price": 1780,
    "first_price": 2500,
@@ -29399,7 +29399,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1780
+     "price": 2000
     }
    ],
    "types": [
@@ -29672,7 +29672,7 @@
     "price": 5000,
     "product_id": "91136",
     "printing": "(187)《ジェスカの意志/Jeska's Will》[CMR] 赤R",
-    "stock": 36,
+    "stock": 30,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/91136?lang=JP"
    },
@@ -29818,7 +29818,7 @@
     "price": 1200,
     "product_id": "91308",
     "printing": "(359)《下生えの競技場/Undergrowth Stadium》[CMR] 土地R",
-    "stock": 432,
+    "stock": 420,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/91308?lang=JP"
    },
@@ -30661,7 +30661,7 @@
     "price": 3000,
     "product_id": "113799",
     "printing": "(755)《不気味な雇われ人/Grim Hireling》[CLB] 黒R",
-    "stock": 72,
+    "stock": 48,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/113799?lang=JP"
    },
@@ -30950,10 +30950,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/AFC/JP/0302.jpg",
    "status": "priced",
    "current": {
-    "price": 1580,
+    "price": 2000,
     "product_id": "101340",
     "printing": "(302)■拡張アート■《無謀な挑戦/Reckless Endeavor》[AFC-BF] 赤R",
-    "stock": 120,
+    "stock": 30,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/101340?lang=JP"
    },
@@ -31014,7 +31014,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1580
+     "price": 2000
     }
    ],
    "types": [
@@ -31099,7 +31099,7 @@
     "price": 1200,
     "product_id": "113860",
     "printing": "(816)《暴走魔法のソーサラー/Wild-Magic Sorcerer》[CLB] 赤R",
-    "stock": 96,
+    "stock": 384,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/113860?lang=JP"
    },
@@ -31962,7 +31962,7 @@
    "name_jp": "歓迎する吸血鬼",
    "name_en": "Welcoming Vampire",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/VOW/JP/0046.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 500,
     "product_id": "106068",
@@ -32405,7 +32405,7 @@
     "price": 400,
     "product_id": "108443",
     "printing": "(013)《告別/Farewell》[NEO] 白R",
-    "stock": 720,
+    "stock": 690,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/108443?lang=JP"
    },
@@ -32476,8 +32476,8 @@
     "W"
    ],
    "wg": {
-    "price": 350,
-    "shop": "カードショップ抜忍",
+    "price": 320,
+    "shop": "晴れる屋",
     "set": "NEO",
     "lang": "JPN",
     "condition": "EX",
@@ -32534,7 +32534,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 350
+     "price": 320
     }
    ],
    "lists": [
@@ -32924,10 +32924,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/NCC/jp/0112.jpg",
    "status": "priced",
    "current": {
-    "price": 1500,
+    "price": 1280,
     "product_id": "111725",
     "printing": "(112)■拡張アート■《天駆ける恐喝者/Aerial Extortionist》[NCC-BF] 白R",
-    "stock": 168,
+    "stock": 336,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/111725?lang=JP"
    },
@@ -32988,7 +32988,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1500
+     "price": 1280
     }
    ],
    "types": [
@@ -33215,7 +33215,7 @@
     "price": 1600,
     "product_id": "111637",
     "printing": "(024)《予定変更/Change of Plans》[NCC] 青R",
-    "stock": 168,
+    "stock": 84,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/111637?lang=JP"
    },
@@ -33648,7 +33648,7 @@
    "name_jp": "動物学者、ベニー・ブラックス",
    "name_en": "Bennie Bracks, Zoologist",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/NCC/jp/bennie_bracks_zoologist_jp_51oq8c76xq.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 1500,
     "product_id": "111699",
@@ -34016,8 +34016,8 @@
     "G"
    ],
    "wg": {
-    "price": 1290,
-    "shop": "カードラッシュ",
+    "price": 1330,
+    "shop": "トレトク",
     "set": "DMC",
     "lang": "JPN",
     "condition": "NM",
@@ -34074,7 +34074,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1290
+     "price": 1330
     }
    ],
    "lists": [
@@ -34086,7 +34086,7 @@
    "name_jp": "意志を縛る者、ディハーダ",
    "name_en": "Dihada, Binder of Wills",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/DMC/jp/1.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 2000,
     "product_id": "117960",
@@ -34235,7 +34235,7 @@
     "price": 1000,
     "product_id": "118134",
     "printing": "(086)■拡張アート■《魂の焚きつけ屋、カドリック/Cadric, Soul Kindler》[DMC-BF] 金R",
-    "stock": 624,
+    "stock": 576,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/118134?lang=JP"
    },
@@ -34382,7 +34382,7 @@
     "price": 1200,
     "product_id": "118138",
     "printing": "(090)■拡張アート■《双頭のヘルカイト/Two-Headed Hellkite》[DMC-BF] 金R",
-    "stock": 600,
+    "stock": 450,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/118138?lang=JP"
    },
@@ -34527,7 +34527,7 @@
    "name_jp": "ジェラードの砂時計ペンダント",
    "name_en": "Gerrard's Hourglass Pendant",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/DMC/jp/17.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 1000,
     "product_id": "118031",
@@ -34648,7 +34648,7 @@
     "price": 4000,
     "product_id": "118144",
     "printing": "(096)■拡張アート■《操舵エンジン/Tiller Engine》[DMC-BF] 茶R",
-    "stock": 180,
+    "stock": 168,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/118144?lang=JP"
    },
@@ -34838,11 +34838,11 @@
     "W"
    ],
    "wg": {
-    "price": 180,
-    "shop": "MINT MALL",
+    "price": 600,
+    "shop": "シングルスター",
     "set": "BRC",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -34896,7 +34896,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 180
+     "price": 600
     }
    ],
    "lists": [
@@ -35900,7 +35900,7 @@
     "price": 1000,
     "product_id": "128908",
     "printing": "(020)《ぎらつく宝球/Glistening Sphere》[ONC] 茶R",
-    "stock": 18,
+    "stock": 36,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/128908?lang=JP"
    },
@@ -36044,7 +36044,7 @@
     "price": 3000,
     "product_id": "131283",
     "printing": "(098)■拡張アート■《騎士の団結/Chivalric Alliance》[MOC] 白R",
-    "stock": 96,
+    "stock": 90,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/131283?lang=JP"
    },
@@ -36190,7 +36190,7 @@
     "price": 1200,
     "product_id": "131200",
     "printing": "(015)《金線の媒介者/Filigree Vector》[MOC] 白R",
-    "stock": 240,
+    "stock": 216,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/131200?lang=JP"
    },
@@ -36626,10 +36626,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/MOC/JP/exsanguinator_cavalry_jp_a7be8f8474.jpg",
    "status": "priced",
    "current": {
-    "price": 780,
+    "price": 900,
     "product_id": "131298",
     "printing": "(113)■拡張アート■《騎兵隊の血抜き師/Exsanguinator Cavalry》[MOC] 黒R",
-    "stock": 432,
+    "stock": 216,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/131298?lang=JP"
    },
@@ -36690,7 +36690,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 780
+     "price": 900
     }
    ],
    "types": [
@@ -37506,7 +37506,7 @@
     "price": 1200,
     "product_id": "196008",
     "printing": "【Foil】(015)■ボーダーレス■《とっつぁん/The Gaffer》[HOC] 白R",
-    "stock": 48,
+    "stock": 36,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/196008?lang=JP"
    },
@@ -37792,15 +37792,15 @@
   {
    "name_jp": "燦光洞のギムリ",
    "name_en": "Gimli of the Glittering Caves",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/LTC/JP/gimli_of_the_glittering_caves_jp_e0d63f82c1.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/LTC/JP/gimli_of_the_glittering_caves_jp_f4bb01c120.jpg",
    "status": "priced",
    "current": {
-    "price": 1800,
-    "product_id": "134342",
-    "printing": "(032)《燦光洞のギムリ/Gimli of the Glittering Caves》[LTC] 赤R",
-    "stock": 84,
+    "price": 1780,
+    "product_id": "134425",
+    "printing": "(115)■拡張アート■《燦光洞のギムリ/Gimli of the Glittering Caves》[LTC] 赤R",
+    "stock": 384,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/134342?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/134425?lang=JP"
    },
    "prev_price": 1800,
    "first_price": 1800,
@@ -37859,7 +37859,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1800
+     "price": 1780
     }
    ],
    "types": [
@@ -37944,7 +37944,7 @@
     "price": 1200,
     "product_id": "134345",
     "printing": "(035)《希望の紡ぎ手、アルウェン/Arwen, Weaver of Hope》[LTC] 緑R",
-    "stock": 144,
+    "stock": 72,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/134345?lang=JP"
    },
@@ -38129,11 +38129,11 @@
     "G"
    ],
    "wg": {
-    "price": 1200,
+    "price": 800,
     "shop": "晴れる屋",
     "set": "LTC",
     "lang": "ENG",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -38187,7 +38187,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1200
+     "price": 800
     }
    ],
    "lists": [
@@ -38228,10 +38228,10 @@
     "W"
    ],
    "wg": {
-    "price": 600,
-    "shop": "ドラゴンスター",
+    "price": 700,
+    "shop": "カードショップSerra",
     "set": "LTC",
-    "lang": "JPN",
+    "lang": "ENG",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -38286,7 +38286,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 600
+     "price": 700
     }
    ],
    "lists": [
@@ -38526,7 +38526,7 @@
     "price": 1000,
     "product_id": "134452",
     "printing": "(142)■拡張アート■《ナズグルの首領/Lord of the Nazgûl》[LTC] 金R",
-    "stock": 432,
+    "stock": 384,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/134452?lang=JP"
    },
@@ -39114,7 +39114,7 @@
     "price": 1800,
     "product_id": "136353",
     "printing": "(715)《忠誠の剝ぎ取り/Flayer of Loyalties》[CMM] 無R",
-    "stock": 30,
+    "stock": 48,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/136353?lang=JP"
    },
@@ -39183,11 +39183,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 1620,
-    "shop": "GOODGAME",
+    "price": 1440,
+    "shop": "晴れる屋",
     "set": "CMM",
     "lang": "JPN",
-    "condition": "NM",
+    "condition": "EX",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -39241,7 +39241,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1620
+     "price": 1440
     }
    ],
    "lists": [
@@ -39258,7 +39258,7 @@
     "price": 5000,
     "product_id": "136354",
     "printing": "(716)《エルドラージ覚醒/Rise of the Eldrazi》[CMM] 無R",
-    "stock": 54,
+    "stock": 48,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/136354?lang=JP"
    },
@@ -39643,11 +39643,11 @@
     "U"
    ],
    "wg": {
-    "price": 3000,
-    "shop": "カードショップサトPin",
+    "price": 2000,
+    "shop": "ドラゴンスター",
     "set": "CMM",
     "lang": "JPN",
-    "condition": "",
+    "condition": "NM",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -39701,7 +39701,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 3000
+     "price": 2000
     }
    ],
    "lists": [
@@ -39832,7 +39832,7 @@
     "price": 500,
     "product_id": "138781",
     "printing": "【Foil】(003)《狡猾な征服者、アリーラ/Alela, Cunning Conqueror》[WOC] 金R",
-    "stock": 408,
+    "stock": 360,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/138781?lang=JP"
    },
@@ -39979,7 +39979,7 @@
     "price": 400,
     "product_id": "138616",
     "printing": "(009)《こだまの大魔導師/Archmage of Echoes》[WOC] 青R",
-    "stock": 96,
+    "stock": 72,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/138616?lang=JP"
    },
@@ -40122,10 +40122,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/WOE/WOC/JP/jp_c10f78cf38.jpg",
    "status": "priced",
    "current": {
-    "price": 1080,
+    "price": 1200,
     "product_id": "138653",
     "printing": "(046)■拡張アート■《柔順な替え玉/Malleable Impostor》[WOC] 青R",
-    "stock": 168,
+    "stock": 78,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/138653?lang=JP"
    },
@@ -40186,7 +40186,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1080
+     "price": 1200
     }
    ],
    "types": [
@@ -40197,7 +40197,7 @@
    ],
    "wg": {
     "price": 1080,
-    "shop": "晴れる屋",
+    "shop": "カードショップSerra",
     "set": "WOC",
     "lang": "JPN",
     "condition": "NM",
@@ -40266,7 +40266,7 @@
    "name_jp": "紛らわしい道標",
    "name_en": "Misleading Signpost",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/WOE/WOC/JP/jp_831cb1c1bf.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 1500,
     "product_id": "138618",
@@ -41133,7 +41133,7 @@
     "price": 2000,
     "product_id": "144338",
     "printing": "(019)《すべてが塵と化す/Everything Comes to Dust》[WHO] 白R",
-    "stock": 24,
+    "stock": 18,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/144338?lang=JP"
    },
@@ -41711,10 +41711,10 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/WHO/JP/jp_5aef9a2dc5.jpg",
    "status": "priced",
    "current": {
-    "price": 2980,
+    "price": 3500,
     "product_id": "144363",
     "printing": "(044)《フレッシュの複製体/Flesh Duplicate》[WHO] 青R",
-    "stock": 384,
+    "stock": 192,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/144363?lang=JP"
    },
@@ -41775,7 +41775,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 2980
+     "price": 3500
     }
    ],
    "types": [
@@ -42691,7 +42691,7 @@
    "name_jp": "宇宙船内の恐竜",
    "name_en": "Dinosaurs on a Spaceship",
    "image_url": "https://files.hareruyamtg.com/img/goods/L/WHO/JP/jp_3f390b9b44.jpg",
-   "status": "priced",
+   "status": "no_stock",
    "current": {
     "price": 1500,
     "product_id": "145876",
@@ -42837,15 +42837,15 @@
   {
    "name_jp": "増殖されし者、マスター",
    "name_en": "The Master, Multiplied",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/WHO/JP/jp_67803de96e.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/WHO/JP/jp_a94fe51c6e.jpg",
    "status": "priced",
    "current": {
-    "price": 700,
-    "product_id": "145618",
-    "printing": "【Foil】(146)《増殖されし者、マスター/The Master, Multiplied》[WHO] 金R",
-    "stock": 144,
+    "price": 680,
+    "product_id": "146013",
+    "printing": "【Foil】(545)■ショーケース■《増殖されし者、マスター/The Master, Multiplied》[WHO-BF] 金R",
+    "stock": 960,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/145618?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/146013?lang=JP"
    },
    "prev_price": 700,
    "first_price": 680,
@@ -42904,7 +42904,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 700
+     "price": 680
     }
    ],
    "types": [
@@ -43598,10 +43598,10 @@
     "W"
    ],
    "wg": {
-    "price": 6000,
-    "shop": "ドラゴンスター",
+    "price": 6999,
+    "shop": "ENNDAL GAMES",
     "set": "LCC",
-    "lang": "ENG",
+    "lang": "JPN",
     "condition": "NM",
     "date": "2026-12-16"
    },
@@ -43656,7 +43656,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 6000
+     "price": 6999
     }
    ],
    "lists": [
@@ -43867,15 +43867,15 @@
   {
    "name_jp": "暗黒の儀式の達人",
    "name_en": "Master of Dark Rites",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/LCC/JP/jp_e82205f225.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/LCC/JP/jp_0e2a4fc927.jpg",
    "status": "priced",
    "current": {
-    "price": 900,
-    "product_id": "148539",
-    "printing": "(051)■拡張アート■《暗黒の儀式の達人/Master of Dark Rites》[LCC] 黒R",
-    "stock": 12,
+    "price": 1000,
+    "product_id": "148571",
+    "printing": "(083)《暗黒の儀式の達人/Master of Dark Rites》[LCC] 黒R",
+    "stock": 192,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/148539?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/148571?lang=JP"
    },
    "prev_price": 900,
    "first_price": 880,
@@ -43934,7 +43934,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 900
+     "price": 1000
     }
    ],
    "types": [
@@ -44697,15 +44697,15 @@
   {
    "name_jp": "大蛇の魂裂き",
    "name_en": "Orochi Soul-Reaver",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/OTJ/OTC/jp_24e9b1cc88.jpg",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/OTJ/OTC/jp_30c70ba59f.jpg",
    "status": "priced",
    "current": {
-    "price": 1000,
-    "product_id": "158242",
-    "printing": "(058)■拡張アート■《大蛇の魂裂き/Orochi Soul-Reaver》[OTC] 黒R",
-    "stock": 432,
+    "price": 880,
+    "product_id": "158206",
+    "printing": "(022)《大蛇の魂裂き/Orochi Soul-Reaver》[OTC] 黒R",
+    "stock": 1584,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/158242?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/158206?lang=JP"
    },
    "prev_price": 1000,
    "first_price": 880,
@@ -44764,7 +44764,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 1000
+     "price": 880
     }
    ],
    "types": [
@@ -44876,7 +44876,7 @@
     "G"
    ],
    "wg": {
-    "price": 900,
+    "price": 1000,
     "shop": "カードショップSerra",
     "set": "OTC",
     "lang": "JPN",
@@ -44934,7 +44934,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 900
+     "price": 1000
     }
    ],
    "lists": [
@@ -44972,11 +44972,11 @@
    ],
    "colors": [],
    "wg": {
-    "price": 450,
-    "shop": "シングルスター",
+    "price": 540,
+    "shop": "GOODGAME",
     "set": "OTC",
     "lang": "JPN",
-    "condition": "",
+    "condition": "NM",
     "date": "2026-12-16"
    },
    "wg_history": [
@@ -45030,7 +45030,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 450
+     "price": 540
     }
    ],
    "lists": [
@@ -45459,7 +45459,7 @@
    "image_url": "https://files.hareruyamtg.com/img/goods/L/TLA/jp_3a21d777c8.webp",
    "status": "priced",
    "current": {
-    "price": 2200,
+    "price": 2000,
     "product_id": "185438",
     "printing": "(191)■拡張アート■《火のベンダー、アバター・ロク/Avatar Roku, Firebender》[TLE] 赤R",
     "stock": 48,
@@ -45523,7 +45523,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 2200
+     "price": 2000
     }
    ],
    "types": [
@@ -46740,7 +46740,7 @@
     "price": 1200,
     "product_id": "189066",
     "printing": "(038)《達人のコイン/Coin of Mastery》[TMC] 茶R",
-    "stock": 120,
+    "stock": 108,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/189066?lang=JP"
    },
@@ -49030,17 +49030,17 @@
    "lists": []
   },
   {
-   "name_jp": "テフェリーの防御",
+   "name_jp": "アンのシェルター",
    "name_en": "Teferi's Protection",
-   "image_url": "https://files.hareruyamtg.com/img/goods/L/MSH/jp_0M2etbfaUG.webp",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TLA/jp_2300e19369.webp",
    "status": "priced",
    "current": {
-    "price": 3000,
-    "product_id": "193050",
-    "printing": "(051)■ボーダーレス■《ティ・チャラの防御/T'Challa's Protection》//《テフェリーの防御/Teferi's Protection》[MAR] 白R",
-    "stock": 48,
+    "price": 3500,
+    "product_id": "185254",
+    "printing": "(007)■ボーダーレス■《アンのシェルター/Aang's Shelter》//《テフェリーの防御/Teferi's Protection》[TLE] 白R",
+    "stock": 144,
     "date": "2026-12-16",
-    "product_url": "https://www.hareruyamtg.com/ja/products/detail/193050?lang=JP"
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/185254?lang=JP"
    },
    "prev_price": 3000,
    "first_price": 3000,
@@ -49055,7 +49055,7 @@
     },
     {
      "date": "2026-12-16",
-     "price": 3000
+     "price": 3500
     }
    ],
    "last_checked": "2026-12-16",
@@ -49087,9 +49087,7 @@
      "price": 2700
     }
    ],
-   "lists": [
-    "staples"
-   ]
+   "lists": []
   },
   {
    "name_jp": "鏡像の悪党、スポック",
@@ -49205,7 +49203,7 @@
     "price": 700,
     "product_id": "33665",
     "printing": "(029)《ミジックスの熟達/Mizzix's Mastery》[C15] 赤R",
-    "stock": 24,
+    "stock": 12,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/33665?lang=JP"
    },
@@ -49313,7 +49311,7 @@
     "price": 1200,
     "product_id": "195572",
     "printing": "(018)■ボーダーレス■《矢来を上げよ/Raise the Palisade》[HOC] 青R",
-    "stock": 48,
+    "stock": 36,
     "date": "2026-12-16",
     "product_url": "https://www.hareruyamtg.com/ja/products/detail/195572?lang=JP"
    },
@@ -49432,6 +49430,227 @@
     {
      "date": "2026-12-16",
      "price": 1200
+    }
+   ],
+   "lists": []
+  },
+  {
+   "name_jp": "統率の灯台",
+   "name_en": "Command Beacon",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/FIN/jp_fc497dcae1.jpg",
+   "status": "priced",
+   "current": {
+    "price": 800,
+    "product_id": "179670",
+    "printing": "(064)■ショーケース■《バラムガーデン/Balamb Garden》//《統率の灯台/Command Beacon》[FCA] 土地R",
+    "stock": 40,
+    "date": "2026-12-16",
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/179670?lang=JP"
+   },
+   "prev_price": null,
+   "first_price": 800,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "price": 800
+    }
+   ],
+   "last_checked": "2026-12-16",
+   "types": [
+    "土地"
+   ],
+   "colors": [],
+   "wg": {
+    "price": 480,
+    "shop": "シングルスター",
+    "set": "TRC",
+    "lang": "ENG",
+    "condition": "",
+    "date": "2026-12-16"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-16",
+     "price": 480
+    }
+   ],
+   "lists": [
+    "staples"
+   ]
+  },
+  {
+   "name_jp": "マダラの鉤爪門",
+   "name_en": "Talon Gates of Madara",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/M3C/JP/jp_f57abb2eac.jpg",
+   "status": "priced",
+   "current": {
+    "price": 12000,
+    "product_id": "160692",
+    "printing": "(082)■拡張アート■《マダラの鉤爪門/Talon Gates of Madara》[M3C] 土地R",
+    "stock": 12,
+    "date": "2026-12-16",
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/160692?lang=JP"
+   },
+   "prev_price": null,
+   "first_price": 12000,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "price": 12000
+    }
+   ],
+   "last_checked": "2026-12-16",
+   "types": [
+    "土地"
+   ],
+   "colors": [],
+   "wg": {
+    "price": 4400,
+    "shop": "カードショップ抜忍",
+    "set": "M3C",
+    "lang": "ENG",
+    "condition": "NM",
+    "date": "2026-12-16"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-16",
+     "price": 4400
+    }
+   ],
+   "lists": [
+    "staples"
+   ]
+  },
+  {
+   "name_jp": "テラン帝国の玉座の間",
+   "name_en": "Shizo, Death's Storehouse",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TRK/jp_IigeWPQ9SU.webp",
+   "status": "priced",
+   "current": {
+    "price": 1500,
+    "product_id": "200172",
+    "printing": "(030)■ボーダーレス■《テラン帝国の玉座の間/Terran Throne Room》//《死の溜まる地、死蔵/Shizo, Death's Storehouse》[SDS] 土地R",
+    "stock": 224,
+    "date": "2026-12-16",
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/200172?lang=JP"
+   },
+   "prev_price": null,
+   "first_price": 1500,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "price": 1500
+    }
+   ],
+   "last_checked": "2026-12-16",
+   "types": [
+    "土地"
+   ],
+   "colors": [
+    "B"
+   ],
+   "wg": {
+    "price": 1200,
+    "shop": "MINT MALL",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-16"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-16",
+     "price": 1200
+    }
+   ],
+   "lists": []
+  },
+  {
+   "name_jp": "都の奉仕人、ジュー・ディー",
+   "name_en": "Sakashima of a Thousand Faces",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TLA/jp_f7cc73ba76.webp",
+   "status": "priced",
+   "current": {
+    "price": 2500,
+    "product_id": "185265",
+    "printing": "(018)■ボーダーレス■《都の奉仕人、ジュー・ディー/Joo Dee, Public Servant》//《千の顔の逆嶋/Sakashima of a Thousand Faces》[TLE] 青R",
+    "stock": 64,
+    "date": "2026-12-16",
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/185265?lang=JP"
+   },
+   "prev_price": null,
+   "first_price": 2500,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "price": 2500
+    }
+   ],
+   "last_checked": "2026-12-16",
+   "types": [
+    "クリーチャー"
+   ],
+   "colors": [
+    "U"
+   ],
+   "wg": {
+    "price": 2500,
+    "shop": "MINT MALL",
+    "set": "TLE",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-16"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-16",
+     "price": 2500
+    }
+   ],
+   "lists": []
+  },
+  {
+   "name_jp": "鏡像の悪党、スポック",
+   "name_en": "Prosper, Tome-Bound",
+   "image_url": "https://files.hareruyamtg.com/img/goods/L/TRK/jp_cBpXEu2YQf.webp",
+   "status": "priced",
+   "current": {
+    "price": 300,
+    "product_id": "200166",
+    "printing": "(024)■ボーダーレス■《鏡像の悪党、スポック/Spock, Mirror Malefactor》//《秘本に縛られし者、プロスパー/Prosper, Tome-Bound》[SDS] 金R",
+    "stock": 864,
+    "date": "2026-12-16",
+    "product_url": "https://www.hareruyamtg.com/ja/products/detail/200166?lang=JP"
+   },
+   "prev_price": null,
+   "first_price": 300,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "price": 300
+    }
+   ],
+   "last_checked": "2026-12-16",
+   "types": [
+    "クリーチャー"
+   ],
+   "colors": [
+    "B",
+    "R"
+   ],
+   "wg": {
+    "price": 150,
+    "shop": "カードショップ抜忍",
+    "set": "",
+    "lang": "JPN",
+    "condition": "NM",
+    "date": "2026-12-16"
+   },
+   "wg_history": [
+    {
+     "date": "2026-12-16",
+     "price": 150
     }
    ],
    "lists": []
