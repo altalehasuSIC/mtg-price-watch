@@ -555,6 +555,81 @@ def discover_lists(here):
     return lists
 
 
+def _norm_name(s):
+    return (s or "").strip().lower()
+
+
+def _merge_history(dst, src):
+    """history / wg_history を日付キーでマージする（同日は dst を優先）。"""
+    by_date = {}
+    for h in src or []:
+        if h.get("date"):
+            by_date[h["date"]] = h
+    for h in dst or []:
+        if h.get("date"):
+            by_date[h["date"]] = h
+    return [by_date[d] for d in sorted(by_date)]
+
+
+def merge_records(dst, src):
+    """
+    同一カードの重複レコード src を dst に統合する。
+    現在価格・ステータス等は last_checked が新しい方を採用し、
+    history / wg_history は日付でマージして失わない。
+    """
+    if (src.get("last_checked") or "") > (dst.get("last_checked") or ""):
+        dst, src = src, dst
+    dst["history"] = _merge_history(dst.get("history"), src.get("history"))
+    dst["wg_history"] = _merge_history(dst.get("wg_history"),
+                                       src.get("wg_history"))
+    if not dst.get("wg") and src.get("wg"):
+        dst["wg"] = src["wg"]
+    if not dst.get("image_url") and src.get("image_url"):
+        dst["image_url"] = src["image_url"]
+    for key in ("types", "colors"):
+        if key not in dst and key in src:
+            dst[key] = src[key]
+    if not dst.get("list_name") and src.get("list_name"):
+        dst["list_name"] = src["list_name"]
+    lists = list(dst.get("lists") or [])
+    for lid in src.get("lists") or []:
+        if lid not in lists:
+            lists.append(lid)
+    if lists:
+        dst["lists"] = lists
+    hist = dst["history"]
+    if hist:
+        dst["first_price"] = hist[0]["price"]
+        if len(hist) >= 2:
+            dst["prev_price"] = hist[-2]["price"]
+    return dst
+
+
+def dedupe_cards(cards):
+    """
+    同一カード（name_en、無ければ name_jp が一致）の重複エントリを統合する。
+    UBリスキン版が最安になると name_jp がリスキン名に上書きされ、
+    リスト名と照合できずに別エントリが増える問題への対策。
+    戻り値: (統合後のリスト, 統合した件数)
+    """
+    result = []
+    by_key = {}
+    merged = 0
+    for rec in cards:
+        key = _norm_name(rec.get("name_en")) or _norm_name(rec.get("name_jp"))
+        if key and key in by_key:
+            kept = merge_records(by_key[key], rec)
+            if kept is not by_key[key]:
+                result[result.index(by_key[key])] = kept
+                by_key[key] = kept
+            merged += 1
+        else:
+            if key:
+                by_key[key] = rec
+            result.append(rec)
+    return result, merged
+
+
 def assign_lists(data, lists_def):
     """
     prices.json の各カードに所属リストIDの配列 `lists` を付け、
@@ -571,7 +646,8 @@ def assign_lists(data, lists_def):
     order = [ld["id"] for ld in lists_def]
     for rec in data.get("cards", []):
         ids = set()
-        for key in (rec.get("name_jp"), rec.get("name_en")):
+        for key in (rec.get("list_name"), rec.get("name_jp"),
+                    rec.get("name_en")):
             if key and norm(key) in membership:
                 ids |= membership[norm(key)]
         rec["lists"] = [lid for lid in order if lid in ids]
@@ -615,13 +691,19 @@ def main(argv):
         with open(prices_path, encoding="utf-8") as f:
             data = json.load(f)
     cards = data.setdefault("cards", [])
+    # 既存データに重複エントリがあれば先に統合する（再発防止）
+    cards, merged = dedupe_cards(cards)
+    data["cards"] = cards
+    if merged:
+        print(f"重複エントリを {merged} 件統合しました")
 
     def norm(s):
         return (s or "").strip().lower()
 
     index = {}
     for rec in cards:
-        for key in (rec.get("name_jp"), rec.get("name_en")):
+        for key in (rec.get("list_name"), rec.get("name_jp"),
+                    rec.get("name_en")):
             if key:
                 index.setdefault(norm(key), rec)
 
@@ -645,6 +727,9 @@ def main(argv):
             }
             cards.append(rec)
             index[norm(name)] = rec
+        # リスト側の表記を保持する。最安版がUBリスキンだと name_jp が
+        # リスキン名に上書きされ、次回リスト名と照合できなくなるため。
+        rec["list_name"] = name
         try:
             time.sleep(SLEEP_SEC)
             status, best, matched = fetch_cheapest(name, translator)
@@ -652,6 +737,20 @@ def main(argv):
             status, best, matched = "error", None, []
             print(f"[{i}/{len(names)}] {name}: ERROR {e}")
         update_record(rec, name, status, best, matched, today)
+        # 取得結果の英語名が既存の別エントリと一致したら統合し、
+        # 同一カードのエントリを増やさない
+        en_key = norm(rec.get("name_en"))
+        other = index.get(en_key) if en_key else None
+        if other is not None and other is not rec:
+            kept = merge_records(other, rec)
+            # 統合で残らなかった方をリストから除く
+            cards.remove(other if kept is rec else rec)
+            rec = kept
+            print(f"  [dedupe] {name}: 既存エントリに統合しました")
+        for key in (rec.get("list_name"), rec.get("name_jp"),
+                    rec.get("name_en")):
+            if key:
+                index[norm(key)] = rec
         enrich_record(rec)  # types/colors が無いカードだけ Scryfall で付与
         wg_status = update_wg(rec, today)  # WG最安も取得（エラー時は既存保持）
         wg_counts[wg_status] = wg_counts.get(wg_status, 0) + 1
